@@ -334,7 +334,7 @@ window.AUTO = {
     {
      "n": "Qwen4-35B-A3B-GGUF",
      "o": "unsloth",
-     "likes": 3413
+     "likes": 3414
     },
     {
      "n": "Qwen4-35B-A3B-Uncensored-GGUF",
