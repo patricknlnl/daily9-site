@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily 9 AM: your AI news, every morning</title>
+  <meta name="description" content="Every day at 9 AM New York time: the AI news in a few minutes. Plain words, what it means for you, and what you can do today.">
+  <meta property="og:title" content="Daily 9 AM">
+  <meta property="og:description" content="Your AI news in a few minutes, every day at 9 AM New York time.">
+  <meta property="og:url" content="https://daily9.am/">
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="badge" href="#">DAILY 9 AM</a>
+    <nav>
+      <a href="#latest">Latest</a>
+      <a href="#archive">Episodes</a>
+      <a href="#news">News</a>
+      <a href="#boards">Leaderboards</a>
+      <a href="#about">About</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <p class="kicker">Every day · 9 AM New York · 3 PM Amsterdam</p>
+      <h1>The AI news<br>in a few <span class="hl">minutes</span>.</h1>
+      <p class="lead">One short episode every morning. What happened in AI in the last 24 hours, what it means for you, and what you can do today that you could not do yesterday.</p>
+      <div class="actions">
+        <a class="btn" href="#latest">Watch today's episode</a>
+        <a class="btn ghost" href="#about">How we make it</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="latest" class="latest">
+    <div class="wrap">
+      <h2>Latest episode</h2>
+      <!-- When the first episode is on YouTube: replace the .placeholder div with
+           <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="Daily 9 AM" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe> -->
+      <div class="player">
+        <div class="placeholder">
+          <span class="badge">DAILY 9 AM</span>
+          <p class="ph-big">First episode<br><span class="hl">coming soon</span></p>
+          <p class="ph-small">New every day at 9 AM New York time</p>
+        </div>
+      </div>
+      <p class="ep-title" id="latest-title">Our first episode is almost ready.</p>
+    </div>
+  </section>
+
+  <section id="archive" class="archive">
+    <div class="wrap">
+      <h2>All episodes</h2>
+      <ul class="eps" id="eps"></ul>
+      <p class="empty" id="empty">The archive fills up from the first episode on. One new episode every day.</p>
+    </div>
+  </section>
+
+  <section id="news" class="news">
+    <div class="wrap">
+      <div class="head-row">
+        <h2>Top AI news</h2>
+        <span class="upd" id="news-upd"></span>
+      </div>
+      <ol class="stories" id="stories"></ol>
+    </div>
+  </section>
+
+  <section id="boards" class="boards">
+    <div class="wrap">
+      <div class="head-row">
+        <h2>The leaderboards that matter</h2>
+        <span class="upd" id="boards-upd"></span>
+      </div>
+      <p class="intro">Who is ahead in AI, and who is rising? These rankings test models in different ways. Tap one to see the live ranking.</p>
+      <ul class="cards" id="cards"></ul>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="wrap two">
+      <div>
+        <h2>About Daily 9 AM</h2>
+        <p>Daily 9 AM is your daily AI news. In a few minutes you hear what happened in AI and why it matters to you. Plain words, no jargon, no hype. We look ahead: new tools, new ideas, and what you can try today.</p>
+      </div>
+      <ul class="facts">
+        <li><b>Every day</b> a new episode, ready by 9 AM New York time.</li>
+        <li><b>Every story</b> comes with its source, so you can read more.</li>
+        <li><b>For everyone</b>: no technical background needed.</li>
+        <li><b>Made with AI</b>: our presenter is an AI avatar of a real person, and the show is made with AI tools.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sponsor">
+    <div class="wrap sponsor-in">
+      <p>Sponsored by</p>
+      <a href="https://tokensaver.ai" target="_blank" rel="noopener">tokensaver.ai</a>
+      <p class="small">tokensaver.ai makes AI coding assistants cheaper to run.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span class="badge small-badge">DAILY 9 AM</span>
+    <span>daily9.am · Sponsored by <a href="https://tokensaver.ai" target="_blank" rel="noopener">tokensaver.ai</a></span>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="auto.js"></script>
+<script>
+  var fmt = function (d, short) {
+    return new Date(d + "T12:00:00").toLocaleDateString("en-US", short ? { month: "short", day: "numeric" } : { weekday: "short", month: "long", day: "numeric", year: "numeric" });
+  };
+  var el = function (tag, cls, text) {
+    var e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e;
+  };
+
+  var AUTO = window.AUTO || {};
+
+  // Top AI news: automatic from the episodes' sources, else by hand from data.js
+  (function () {
+    var ol = document.getElementById("stories");
+    var news = (AUTO.news && AUTO.news.length) ? AUTO.news : (window.NEWS || []);
+    news.forEach(function (n) {
+      var li = el("li"), a = el("a");
+      a.href = n.url; a.target = "_blank"; a.rel = "noopener";
+      a.append(el("span", "t", n.title), el("span", "m", fmt(n.date, true) + " · " + n.source));
+      li.append(a); ol.append(li);
+    });
+    var upd = (AUTO.news && AUTO.news.length) ? AUTO.updated : window.NEWS_UPDATED;
+    if (upd) document.getElementById("news-upd").textContent = "Updated " + fmt(upd, true);
+  })();
+
+  // Chart: best score so far, as a step line over time
+  function chart(h, unit) {
+    var W = 300, H = 92, P = 4, NS = "http://www.w3.org/2000/svg";
+    var t = function (d) { return new Date(d + "T12:00:00").getTime(); };
+    var pts = h.slice(); pts.push([AUTO.updated || h[h.length - 1][0], h[h.length - 1][1]]);
+    var x0 = t(pts[0][0]), x1 = t(pts[pts.length - 1][0]) || x0 + 1;
+    var lo = Math.min.apply(null, pts.map(function (p) { return p[1]; })), hi = Math.max.apply(null, pts.map(function (p) { return p[1]; }));
+    if (unit === "%") { lo = 0; hi = Math.max(hi, 10); }
+    var X = function (d) { return P + (t(d) - x0) / (x1 - x0 || 1) * (W - 2 * P); };
+    var Y = function (v) { return H - P - (v - lo) / (hi - lo || 1) * (H - 2 * P); };
+    var d = "", area;
+    pts.forEach(function (p, i) { d += (i ? " H" + X(p[0]).toFixed(1) + " V" : "M" + X(p[0]).toFixed(1) + " ") + Y(p[1]).toFixed(1); });
+    area = d + " V" + (H - P) + " H" + X(pts[0][0]).toFixed(1) + " Z";
+    var svg = document.createElementNS(NS, "svg");
+    svg.setAttribute("viewBox", "0 0 " + W + " " + H); svg.setAttribute("class", "chart"); svg.setAttribute("aria-hidden", "true");
+    var f = document.createElementNS(NS, "path"); f.setAttribute("d", area); f.setAttribute("class", "area");
+    var l = document.createElementNS(NS, "path"); l.setAttribute("d", d); l.setAttribute("class", "line");
+    var last = pts[pts.length - 1], c = document.createElementNS(NS, "circle");
+    c.setAttribute("cx", X(last[0])); c.setAttribute("cy", Y(last[1])); c.setAttribute("r", 4);
+    svg.append(f, l, c);
+    var box = el("span", "chartbox");
+    var axis = el("span", "axis");
+    axis.append(el("span", "", pts[0][0].slice(0, 4)), el("span", "", "best score so far"), el("span", "", "now"));
+    box.append(svg, axis);
+    return box;
+  }
+  var who = function (p) { return p.n + (p.o ? " (" + p.o + ")" : ""); };
+  var val = function (p, unit) { return " · " + p.s + (unit || ""); };
+
+  // Leaderboards: automatic data from auto.js where there is a key, else by hand from data.js
+  (function () {
+    var ul = document.getElementById("cards");
+    var boards = AUTO.boards || {};
+    (window.LEADERBOARDS || []).forEach(function (b) {
+      var li = el("li"), a = el("a"), A = b.key && boards[b.key];
+      a.href = b.url; a.target = "_blank"; a.rel = "noopener";
+      a.append(el("span", "n", b.name), el("span", "w", b.what));
+      var add = function (cls, lab, txt) { var s = el("span", cls); s.append(el("b", "", lab + ": "), txt); a.append(s); };
+      if (A && A.top) {                       // Hugging Face trending: top 3
+        var ol = el("ol", "top3");
+        A.top.slice(0, 3).forEach(function (m) { var i = el("li"); i.append(el("b", "", m.n), " " + m.o); ol.append(i); });
+        a.append(el("span", "l", "Trending now"), ol);
+      } else if (A && A.leader) {
+        add("l", "#1 now", who(A.leader) + val(A.leader, A.unit));
+        if (A.rising) add("tr", "Rising", who(A.rising) + val(A.rising, A.unit));
+        if (A.history && A.history.length > 1) a.append(chart(A.history, A.unit));
+      } else {
+        if (b.leader) add("l", b.label || "#1 now", b.leader);
+        if (b.trending) add("tr", "Trending", b.trending);
+      }
+      a.append(el("span", "go", "See the live ranking →"));
+      li.append(a); ul.append(li);
+    });
+    var upd = AUTO.updated || window.LEADERBOARDS_UPDATED;
+    if (upd) document.getElementById("boards-upd").textContent = "Updated " + fmt(upd, true);
+  })();
+
+  // Archive and latest episode from data.js (newest first)
+  (function () {
+    var seen = {}, list = (AUTO.episodes || []).concat(window.EPISODES || []).filter(function (e) {
+      if (seen[e.youtube]) return false; seen[e.youtube] = 1; return true;
+    }).sort(function (x, y) { return x.date < y.date ? 1 : -1; });
+    var ul = document.getElementById("eps");
+    if (!list.length) return;
+    document.getElementById("empty").hidden = true;
+    list.forEach(function (ep) {
+      var li = document.createElement("li");
+      var a = document.createElement("a");
+      a.href = "https://www.youtube.com/watch?v=" + encodeURIComponent(ep.youtube);
+      a.target = "_blank"; a.rel = "noopener";
+      var img = document.createElement("img");
+      img.src = "https://i.ytimg.com/vi/" + encodeURIComponent(ep.youtube) + "/mqdefault.jpg";
+      img.alt = ""; img.loading = "lazy";
+      var t = document.createElement("span"); t.className = "t"; t.textContent = ep.title;
+      var d = document.createElement("span"); d.className = "d"; d.textContent = fmt(ep.date);
+      a.append(img, d, t); li.append(a); ul.append(li);
+    });
+    var first = list[0];
+    var f = document.createElement("iframe");
+    f.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(first.youtube);
+    f.title = first.title;
+    f.allow = "accelerometer; encrypted-media; gyroscope; picture-in-picture";
+    f.allowFullscreen = true;
+    var p = document.querySelector(".player");
+    p.innerHTML = ""; p.append(f);
+    document.getElementById("latest-title").textContent = fmt(first.date) + " · " + first.title;
+  })();
+</script>
+</body>
+</html>
