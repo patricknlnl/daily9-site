@@ -1,6 +1,6 @@
 // Written by bijwerken.py every day. Do not edit by hand: changes are overwritten.
 window.AUTO = {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "episodes": [],
  "news": [],
  "boards": {
@@ -329,32 +329,36 @@ window.AUTO = {
     {
      "n": "Qwen4-35B-A3B",
      "o": "Qwen",
-     "likes": 8499
+     "likes": 8723
     },
     {
      "n": "Qwen4-35B-A3B-GGUF",
      "o": "unsloth",
-     "likes": 3417
-    },
-    {
-     "n": "Qwen4-35B-A3B-Uncensored-GGUF",
-     "o": "AtomicChat",
-     "likes": 2973
+     "likes": 3509
     },
     {
      "n": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
      "o": "ISTA-DASLab",
-     "likes": 1713
+     "likes": 1838
+    },
+    {
+     "n": "Qwen4-35B-A3B-Uncensored-GGUF",
+     "o": "AtomicChat",
+     "likes": 3158
     },
     {
      "n": "Ideogram-4.6-dev",
      "o": "ideogram-ai",
-     "likes": 798
+     "likes": 863
     }
    ],
    "history": [
     [
      "2026-12-11",
+     "Qwen/Qwen4-35B-A3B"
+    ],
+    [
+     "2026-12-12",
      "Qwen/Qwen4-35B-A3B"
     ]
    ]
