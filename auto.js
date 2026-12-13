@@ -329,7 +329,7 @@ window.AUTO = {
     {
      "n": "Qwen4-35B-A3B",
      "o": "Qwen",
-     "likes": 8957
+     "likes": 8962
     },
     {
      "n": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -344,7 +344,7 @@ window.AUTO = {
     {
      "n": "Qwen4-35B-A3B-Uncensored-GGUF",
      "o": "AtomicChat",
-     "likes": 3284
+     "likes": 3286
     },
     {
      "n": "Ideogram-4.6-dev",
