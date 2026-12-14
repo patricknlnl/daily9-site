@@ -115,6 +115,9 @@ h2 { font-size: clamp(26px, 4vw, 38px); }
 .foot-in { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
 .foot a { color: var(--mint); }
 .small-badge { font-size: 14px; padding: 5px 10px; }
+.logo img { height: 48px; display: block; }
+.logo-klein { height: 30px; display: block; }
+.legal { margin: 10px auto 0; font-size: 11px; opacity: .6; }
 
 @media (max-width: 720px) {
   body { font-size: 16px; }
