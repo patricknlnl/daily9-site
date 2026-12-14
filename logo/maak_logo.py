@@ -39,10 +39,12 @@ def woordmerk(donker, oranje):
         rect(879, 770, 941, 1085, d),                                          # l
         f'<polygon points="956,858 1023,858 1077,1003 1130,858 1196,858 1077,1162 1012,1162 1044,1080" fill="{d}"/>',  # y
         negen(d, o),
-        f'<circle cx="1487" cy="1160" r="10" fill="{d}"/>',                    # .
-        ring(1540, 1137, 23, 11, d), rect(1563, 1103, 1574, 1168, d),           # a
+        '<g transform="translate(1530,1085) scale(1.9) translate(-1487,-1168)">',  # .am, larger, on the main baseline
+        f'<circle cx="1487" cy="1160" r="13" fill="{d}"/>',                    # .
+        ring(1538, 1137, 23, 16, d), rect(1561, 1103, 1577, 1168, d),           # a
         f'<path d="M1597,1168 V1103 M1597,1133 a24,24 0 0 1 48,0 V1168 M1645,1133 a24,24 0 0 1 48,0 V1168" '
-        f'fill="none" stroke="{d}" stroke-width="11"/>',                       # m
+        f'fill="none" stroke="{d}" stroke-width="16"/>',                       # m
+        '</g>',
     ]
     return delen
 
@@ -55,15 +57,15 @@ def svg(inhoud, vb, bg=None):
 
 for naam, (donker, oranje) in KLEUREN.items():
     w = woordmerk(donker, oranje)
-    (HIER / f"daily9-{naam}.svg").write_text(svg(w, (200, 690, 1540, 590)), encoding="utf-8")
+    (HIER / f"daily9-{naam}.svg").write_text(svg(w, (200, 690, 1770, 590)), encoding="utf-8")
     # light version for dark backgrounds
     (HIER / f"daily9-{naam}-licht.svg").write_text(
-        svg(woordmerk("#f6efe1", oranje), (200, 690, 1540, 590), bg=donker), encoding="utf-8")
+        svg(woordmerk("#f6efe1", oranje), (200, 690, 1770, 590), bg=donker), encoding="utf-8")
     # square mark for avatars and favicon: the 9-clock on the dark colour
     (HIER / f"icoon-{naam}.svg").write_text(
         svg([negen("#f6efe1", oranje, dx=-1391, dy=-887)], (-310, -232, 620, 620), bg=donker),
         encoding="utf-8")
 # light, transparent version for the site header and footer (house green)
 (HIER / "daily9-licht.svg").write_text(
-    svg(woordmerk("#f6efe1", KLEUREN["groen"][1]), (200, 690, 1540, 590)), encoding="utf-8")
+    svg(woordmerk("#f6efe1", KLEUREN["groen"][1]), (200, 690, 1770, 590)), encoding="utf-8")
 print("klaar")
