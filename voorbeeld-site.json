@@ -1,0 +1,34 @@
+{
+  "dag": "2026-12-12",
+  "video": "",
+  "ticker": "NVDA 127.53 ▲1.6% • MSFT 468.10 ▼0.4% • AI weather model gives 10-day forecasts in seconds • Open-weight model matches closed rivals on coding tests • GOOGL 178.20 ▲0.3% • Not financial advice.",
+  "items": [
+    {
+      "slug": "ai-weather-forecasts",
+      "soort": "breaking",
+      "titel": "AI weather model gives 10-day forecasts in seconds",
+      "samenvatting": "A new AI model produces a 10-day weather forecast in seconds on a single computer. Forecasters say it could bring faster storm warnings to places with little computing power.",
+      "bron": "Example News",
+      "url": "https://example.com/news/ai-weather-forecasts",
+      "beeld": ""
+    },
+    {
+      "slug": "open-weight-coding-model",
+      "soort": "hoofd",
+      "titel": "Open-weight model matches closed rivals on coding tests",
+      "samenvatting": "A new model that anyone can download scored close to the best paid models on a common set of programming tasks. For developers this means strong coding help can run on their own hardware, at lower cost.",
+      "bron": "Example Tech Daily",
+      "url": "https://example.com/news/open-weight-coding",
+      "beeld": ""
+    },
+    {
+      "slug": "three-ai-tools-small-teams",
+      "soort": "kop",
+      "titel": "Three AI tools small teams can try today",
+      "samenvatting": "Meeting notes, a support inbox helper and a spreadsheet assistant. All three have free tiers, need no coding, and can be set up in under an hour. Start with one task you repeat every week.",
+      "bron": "Example Blog",
+      "url": "https://example.com/blog/ai-tools-small-teams",
+      "beeld": ""
+    }
+  ]
+}

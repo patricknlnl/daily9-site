@@ -148,3 +148,7 @@ section[id] { scroll-margin-top: 64px; }
 .top3 { margin: 2px 0 0; padding-left: 22px; font-size: 15px; display: grid; gap: 3px; }
 .top3 b { color: #fff; }
 .top3 li::marker { color: var(--yellow); font-weight: 800; }
+
+/* front page: link to the day page under the ticker */
+.today-link { display: block; width: min(1080px, 100% - 40px); margin: 0 auto; padding: 10px 0; font-weight: 800; font-size: 15px; color: var(--green, #123a2c); text-decoration: none; }
+.today-link:hover { text-decoration: underline; }

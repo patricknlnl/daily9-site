@@ -26,6 +26,7 @@
     </nav>
   </div>
 </header>
+<div id="today-ticker" hidden></div>
 
 <main>
   <section class="hero">
@@ -119,6 +120,7 @@
 
 <script src="data.js"></script>
 <script src="auto.js"></script>
+<script src="vandaag.js"></script>
 <script>
   var fmt = function (d, short) {
     return new Date(d + "T12:00:00").toLocaleDateString("en-US", short ? { month: "short", day: "numeric" } : { weekday: "short", month: "long", day: "numeric", year: "numeric" });
@@ -128,6 +130,53 @@
   };
 
   var AUTO = window.AUTO || {};
+
+  // Today's ticker: same markup as ticker_band() in dagpaginas.py. Returns "" when there is nothing to show
+  // (no TODAY, no ticker text, or a day more than 2 days before today in UTC).
+  function renderTodayTicker(today, now) {
+    var esc = function (s) {
+      return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;").replace(/'/g, "&#x27;");
+    };
+    if (!today || !today.ticker) return "";
+    var dagMs = Date.parse(today.dag + "T00:00:00Z");
+    if (isNaN(dagMs)) return "";
+    var nowDay = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate());
+    if ((nowDay - dagMs) / 86400000 > 2) return "";
+
+    var text = String(today.ticker).trim(), items = today.items || [], pairs = [];
+    items.forEach(function (it) { if (it.titel) pairs.push([it.titel, it.href]); });
+    pairs.forEach(function (p) {
+      if (text.indexOf(p[0]) < 0) text = text ? text + " • " + p[0] : p[0];
+    });
+    // Longest titles first; at each position the first matching title becomes a link
+    pairs.sort(function (a, b) { return b[0].length - a[0].length; });
+    var out = "", pos = 0, i = 0;
+    while (i < text.length) {
+      var hit = null;
+      for (var k = 0; k < pairs.length; k++) {
+        if (text.substr(i, pairs[k][0].length) === pairs[k][0]) { hit = pairs[k]; break; }
+      }
+      if (hit) {
+        out += esc(text.slice(pos, i)) + '<a href="' + esc(hit[1]) + '">' + esc(hit[0]) + "</a>";
+        i += hit[0].length; pos = i;
+      } else {
+        i++;
+      }
+    }
+    out += esc(text.slice(pos));
+    return '<div class="ticker" aria-label="Ticker">' +
+      '<div class="ticker-track"><span class="tick-copy">' + out + '</span>' +
+      '<span class="tick-copy" aria-hidden="true">' + out + '</span></div></div>\n' +
+      '<a class="today-link" href="/' + esc(today.dag) + '/">Today\'s news →</a>';
+  }
+
+  (function () {
+    var box = document.getElementById("today-ticker");
+    var html = renderTodayTicker(window.TODAY, new Date());
+    if (!html) return;
+    box.innerHTML = html; box.hidden = false;
+  })();
 
   // Top AI news: automatic from the episodes' sources, else by hand from data.js
   (function () {
