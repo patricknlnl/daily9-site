@@ -329,22 +329,22 @@ window.AUTO = {
     {
      "n": "Qwen4-35B-A3B",
      "o": "Qwen",
-     "likes": 9355
+     "likes": 9361
     },
     {
      "n": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
      "o": "ISTA-DASLab",
-     "likes": 2107
+     "likes": 2109
     },
     {
      "n": "Qwen4-35B-A3B-GGUF",
      "o": "unsloth",
-     "likes": 3779
+     "likes": 3782
     },
     {
      "n": "Qwen4-35B-A3B-Uncensored-GGUF",
      "o": "AtomicChat",
-     "likes": 3496
+     "likes": 3497
     },
     {
      "n": "Ideogram-4.6-dev",
