@@ -1,6 +1,6 @@
 // Written by bijwerken.py every day. Do not edit by hand: changes are overwritten.
 window.AUTO = {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "episodes": [],
  "news": [],
  "boards": {
@@ -327,29 +327,29 @@ window.AUTO = {
   "hf": {
    "top": [
     {
+     "n": "DeepSeek-V4.1-Flash-1214",
+     "o": "deepseek-ai",
+     "likes": 2509
+    },
+    {
      "n": "Qwen4-35B-A3B",
      "o": "Qwen",
-     "likes": 9413
-    },
-    {
-     "n": "Qwen4-35B-A3B-GGUF",
-     "o": "unsloth",
-     "likes": 3804
-    },
-    {
-     "n": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
-     "o": "ISTA-DASLab",
-     "likes": 2123
+     "likes": 9748
     },
     {
      "n": "Qwen4-35B-A3B-Uncensored-GGUF",
      "o": "AtomicChat",
-     "likes": 3525
+     "likes": 3702
     },
     {
-     "n": "Ideogram-4.6-dev",
-     "o": "ideogram-ai",
-     "likes": 1039
+     "n": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
+     "o": "ISTA-DASLab",
+     "likes": 2202
+    },
+    {
+     "n": "Qwen4-35B-A3B-GGUF",
+     "o": "unsloth",
+     "likes": 3921
     }
    ],
    "history": [
@@ -368,6 +368,10 @@ window.AUTO = {
     [
      "2026-12-14",
      "Qwen/Qwen4-35B-A3B"
+    ],
+    [
+     "2026-12-15",
+     "deepseek-ai/DeepSeek-V4.1-Flash-1214"
     ]
    ]
   }
