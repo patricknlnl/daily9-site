@@ -1,26 +1,21 @@
 // Written by bijwerken.py every day. Do not edit by hand: changes are overwritten.
 window.AUTO = {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "episodes": [],
  "news": [],
  "boards": {
   "eci": {
    "leader": {
-    "s": 172.3,
-    "d": "2026-11-09",
-    "n": "Claude Fable 5.2",
-    "o": "Anthropic"
+    "s": 174.9,
+    "d": "2026-12-11",
+    "n": "GPT-6.3 Astra",
+    "o": "OpenAI"
    },
-   "rising": {
-    "s": 170.8,
-    "d": "2026-11-18",
-    "n": "Gemini 4 Neon",
-    "o": "Google DeepMind"
-   },
+   "rising": null,
    "history": [
     [
      "2023-02-24",
-     102.0
+     102.2
     ],
     [
      "2023-03-14",
@@ -28,7 +23,7 @@ window.AUTO = {
     ],
     [
      "2024-01-25",
-     124.8
+     124.9
     ],
     [
      "2024-02-29",
@@ -36,11 +31,11 @@ window.AUTO = {
     ],
     [
      "2024-04-09",
-     125.9
+     126.0
     ],
     [
      "2024-05-13",
-     128.1
+     128.2
     ],
     [
      "2024-06-20",
@@ -60,7 +55,7 @@ window.AUTO = {
     ],
     [
      "2025-04-16",
-     147.0
+     147.1
     ],
     [
      "2025-06-10",
@@ -76,7 +71,7 @@ window.AUTO = {
     ],
     [
      "2025-11-18",
-     153.0
+     152.9
     ],
     [
      "2025-12-11",
@@ -88,31 +83,35 @@ window.AUTO = {
     ],
     [
      "2026-04-23",
-     162.7
+     162.6
     ],
     [
      "2026-06-09",
-     163.8
+     163.7
     ],
     [
      "2026-07-24",
-     164.2
+     164.1
     ],
     [
      "2026-09-01",
-     166.4
+     166.3
     ],
     [
      "2026-09-03",
-     168.5
+     168.3
     ],
     [
      "2026-11-09",
      172.3
+    ],
+    [
+     "2026-12-11",
+     174.9
     ]
    ],
    "unit": "",
-   "count": 269
+   "count": 271
   },
   "swe": {
    "leader": {
@@ -329,27 +328,27 @@ window.AUTO = {
     {
      "n": "DeepSeek-V4.1-Flash-1214",
      "o": "deepseek-ai",
-     "likes": 2658
+     "likes": 2960
     },
     {
      "n": "Qwen4-35B-A3B",
      "o": "Qwen",
-     "likes": 9828
+     "likes": 9997
     },
     {
      "n": "Qwen4-35B-A3B-Uncensored-GGUF",
      "o": "AtomicChat",
-     "likes": 3762
+     "likes": 3892
     },
     {
      "n": "Ideogram-4.6-dev",
      "o": "ideogram-ai",
-     "likes": 1166
+     "likes": 1238
     },
     {
      "n": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
      "o": "ISTA-DASLab",
-     "likes": 2231
+     "likes": 2301
     }
    ],
    "history": [
@@ -371,6 +370,10 @@ window.AUTO = {
     ],
     [
      "2026-12-15",
+     "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    ],
+    [
+     "2026-12-16",
      "deepseek-ai/DeepSeek-V4.1-Flash-1214"
     ]
    ]
