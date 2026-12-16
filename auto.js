@@ -4,6 +4,21 @@ window.AUTO = {
  "episodes": [
   {
    "date": "2026-12-16",
+   "title": "Claude Code: read files with 5.2× fewer tokens | tokensaver.ai",
+   "youtube": "J5j-ocUTWR8"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Google DeepMind Debuts Gemini Live Duplex 1 #Shorts",
+   "youtube": "8sxwB22Hdpc"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Google Lyria 4 turns your hums into full tracks #Shorts",
+   "youtube": "uNfUoWrFGTQ"
+  },
+  {
+   "date": "2026-12-16",
    "title": "Anthropic Now Has 8 Agents for Every Employee",
    "youtube": "BKsR6e8ZXIw"
   }
@@ -73,7 +88,7 @@ window.AUTO = {
  "boards": {
   "eci": {
    "leader": {
-    "s": 174.9,
+    "s": 175.1,
     "d": "2026-12-11",
     "n": "GPT-6.3 Astra",
     "o": "OpenAI"
@@ -82,7 +97,7 @@ window.AUTO = {
    "history": [
     [
      "2023-02-24",
-     102.2
+     102.0
     ],
     [
      "2023-03-14",
@@ -102,7 +117,7 @@ window.AUTO = {
     ],
     [
      "2024-05-13",
-     128.2
+     128.1
     ],
     [
      "2024-06-20",
@@ -118,11 +133,11 @@ window.AUTO = {
     ],
     [
      "2025-03-31",
-     144.0
+     144.1
     ],
     [
      "2025-04-16",
-     147.1
+     147.0
     ],
     [
      "2025-06-10",
@@ -138,7 +153,7 @@ window.AUTO = {
     ],
     [
      "2025-11-18",
-     152.9
+     153.0
     ],
     [
      "2025-12-11",
@@ -162,23 +177,23 @@ window.AUTO = {
     ],
     [
      "2026-09-01",
-     166.3
+     166.1
     ],
     [
      "2026-09-03",
-     168.3
+     168.7
     ],
     [
      "2026-11-09",
-     172.3
+     172.1
     ],
     [
      "2026-12-11",
-     174.9
+     175.1
     ]
    ],
    "unit": "",
-   "count": 271
+   "count": 272
   },
   "swe": {
    "leader": {
@@ -395,27 +410,27 @@ window.AUTO = {
     {
      "n": "DeepSeek-V4.1-Flash-1214",
      "o": "deepseek-ai",
-     "likes": 3105
+     "likes": 3224
     },
     {
      "n": "Qwen4-35B-A3B",
      "o": "Qwen",
-     "likes": 10071
-    },
-    {
-     "n": "Ideogram-4.6-dev",
-     "o": "ideogram-ai",
-     "likes": 1259
+     "likes": 10147
     },
     {
      "n": "Qwen4-35B-A3B-Uncensored-GGUF",
      "o": "AtomicChat",
-     "likes": 3946
+     "likes": 4006
     },
     {
      "n": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
      "o": "ISTA-DASLab",
-     "likes": 2322
+     "likes": 2354
+    },
+    {
+     "n": "Ideogram-4.6-dev",
+     "o": "ideogram-ai",
+     "likes": 1292
     }
    ],
    "history": [
