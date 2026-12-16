@@ -1,8 +1,75 @@
 // Written by bijwerken.py every day. Do not edit by hand: changes are overwritten.
 window.AUTO = {
  "updated": "2026-12-16",
- "episodes": [],
- "news": [],
+ "episodes": [
+  {
+   "date": "2026-12-16",
+   "title": "Anthropic Now Has 8 Agents for Every Employee",
+   "youtube": "BKsR6e8ZXIw"
+  }
+ ],
+ "news": [
+  {
+   "title": "Anthropic Now Has 8 Agents for Every Employee",
+   "source": "Anthropic Institute",
+   "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Allstate blames AI-driven cyberattacks for outage",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "AI Turns Heart MRI Scans Into 3D Movies of 78,000 People",
+   "source": "News-Medical",
+   "url": "https://www.news-medical.net/news/20261214/Motion-capture-technology-and-AI-turn-MRI-scans-into-3D-movies-of-the-heart.aspx",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Google study: scientists using AI save 8 hours weekly",
+   "source": "Google",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Claude Now Lets You Create Widgets on iOS and Android",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Google begins rolling out Gemini Agent to free users",
+   "source": "Android Central",
+   "url": "https://www.androidcentral.com/apps-software/ai/googles-new-gemini-agent-handles-your-errands-for-free-and-its-coming-for-chatgpt-and-claude",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "More Than One-Third of Investors Consult AI Before Big Financial Decisions",
+   "source": "PwC",
+   "url": "https://www.pwc.com/gx/en/news-room/press-releases/2026/investors-consult-with-ai-before-major-financial-decision.html",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "Meta researchers present a model that reconstructs viewed images from brain activity",
+   "source": "Le Monde",
+   "url": "https://www.lemonde.fr/en/science/article/2026/12/15/meta-strives-to-transcribe-what-our-brain-sees-into-video-with-universal-ai-neuroscience-model_6804481_10.html",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "$200 Billion of AI Chips Reportedly Wait for Power",
+   "source": "Chip Dispatch",
+   "url": "https://theinference.org/article/sixth-street-s-waxman-200-billion-of-ai-chips-are-sitting-in-warehouses",
+   "date": "2026-12-16"
+  },
+  {
+   "title": "UK Regulator Orders WhatsApp to Allow Rival AI Agents",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+   "date": "2026-12-16"
+  }
+ ],
  "boards": {
   "eci": {
    "leader": {
@@ -328,27 +395,27 @@ window.AUTO = {
     {
      "n": "DeepSeek-V4.1-Flash-1214",
      "o": "deepseek-ai",
-     "likes": 3015
+     "likes": 3105
     },
     {
      "n": "Qwen4-35B-A3B",
      "o": "Qwen",
-     "likes": 10021
+     "likes": 10071
     },
     {
      "n": "Ideogram-4.6-dev",
      "o": "ideogram-ai",
-     "likes": 1245
+     "likes": 1259
     },
     {
      "n": "Qwen4-35B-A3B-Uncensored-GGUF",
      "o": "AtomicChat",
-     "likes": 3909
+     "likes": 3946
     },
     {
      "n": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
      "o": "ISTA-DASLab",
-     "likes": 2308
+     "likes": 2322
     }
    ],
    "history": [
