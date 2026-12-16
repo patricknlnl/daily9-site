@@ -328,27 +328,27 @@ window.AUTO = {
     {
      "n": "DeepSeek-V4.1-Flash-1214",
      "o": "deepseek-ai",
-     "likes": 2960
+     "likes": 2967
     },
     {
      "n": "Qwen4-35B-A3B",
      "o": "Qwen",
-     "likes": 9997
+     "likes": 9999
     },
     {
      "n": "Qwen4-35B-A3B-Uncensored-GGUF",
      "o": "AtomicChat",
-     "likes": 3892
+     "likes": 3893
     },
     {
      "n": "Ideogram-4.6-dev",
      "o": "ideogram-ai",
-     "likes": 1238
+     "likes": 1239
     },
     {
      "n": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
      "o": "ISTA-DASLab",
-     "likes": 2301
+     "likes": 2302
     }
    ],
    "history": [
