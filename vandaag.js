@@ -1,30 +1,30 @@
 window.TODAY = {
-  "dag": "2026-12-13",
-  "ticker": "Nasdaq 100 futures 26322.50 ▲1.2% • S&P 500 futures 7068.75 ▲0.2% • NVDA 127.53 ▲1.6% • MSFT 439.91 ▼0.4% • GOOGL 268.85 ▼1.2% • META 687.34 ▲5.9% • AMZN 252.39 ▲1.0% • AAPL 338.65 ▼0.8% • AMD 420.28 ▲3.1% • TSM 330.97 ▲2.1% • OpenAI reveals ChatGPT energy and water per question • OpenAI Releases GPT-6.3 Astra With Audio-Video and 24-Hour Mode • Nasdaq Confirms Anthropic Will Join the Nasdaq-100 Index • OpenAI Model Claims Proofs of Classic Math Conjectures • Not financial advice.",
+  "dag": "2026-12-16",
+  "ticker": "Anthropic: AI Agents Now Outnumber Its Employees • OpenAI Claims AI Proof of Beal's Conjecture • Google's Lyria 4 Lets You Co-Produce Full Songs • Allstate Says Its Outage Was Caused by AI-Driven Cyberattacks • Not financial advice.",
   "items": [
     {
-      "slug": "openai-reveals-chatgpt-energy-and-water-per-question",
-      "titel": "OpenAI reveals ChatGPT energy and water per question",
+      "slug": "anthropic-ai-agents-now-outnumber-its-employees",
+      "titel": "Anthropic: AI Agents Now Outnumber Its Employees",
       "soort": "hoofd",
-      "href": "/2026-12-13/openai-reveals-chatgpt-energy-and-water-per-question/"
+      "href": "/2026-12-16/anthropic-ai-agents-now-outnumber-its-employees/"
     },
     {
-      "slug": "openai-releases-gpt-6-3-astra-with-audio-video-and-24-hour-m",
-      "titel": "OpenAI Releases GPT-6.3 Astra With Audio-Video and 24-Hour Mode",
+      "slug": "openai-claims-ai-proof-of-beal-s-conjecture",
+      "titel": "OpenAI Claims AI Proof of Beal's Conjecture",
       "soort": "kop",
-      "href": "/2026-12-13/openai-releases-gpt-6-3-astra-with-audio-video-and-24-hour-m/"
+      "href": "/2026-12-16/openai-claims-ai-proof-of-beal-s-conjecture/"
     },
     {
-      "slug": "nasdaq-confirms-anthropic-will-join-the-nasdaq-100-index",
-      "titel": "Nasdaq Confirms Anthropic Will Join the Nasdaq-100 Index",
+      "slug": "google-s-lyria-4-lets-you-co-produce-full-songs",
+      "titel": "Google's Lyria 4 Lets You Co-Produce Full Songs",
       "soort": "kop",
-      "href": "/2026-12-13/nasdaq-confirms-anthropic-will-join-the-nasdaq-100-index/"
+      "href": "/2026-12-16/google-s-lyria-4-lets-you-co-produce-full-songs/"
     },
     {
-      "slug": "openai-model-claims-proofs-of-classic-math-conjectures",
-      "titel": "OpenAI Model Claims Proofs of Classic Math Conjectures",
+      "slug": "allstate-says-its-outage-was-caused-by-ai-driven-cyberattack",
+      "titel": "Allstate Says Its Outage Was Caused by AI-Driven Cyberattacks",
       "soort": "kop",
-      "href": "/2026-12-13/openai-model-claims-proofs-of-classic-math-conjectures/"
+      "href": "/2026-12-16/allstate-says-its-outage-was-caused-by-ai-driven-cyberattack/"
     }
   ]
 };
