@@ -1,30 +1,30 @@
 window.TODAY = {
-  "dag": "2026-12-16",
-  "ticker": "Anthropic: AI Agents Now Outnumber Its Employees • OpenAI Claims AI Proof of Beal's Conjecture • Google's Lyria 4 Lets You Co-Produce Full Songs • Allstate Says Its Outage Was Caused by AI-Driven Cyberattacks • Not financial advice.",
+  "dag": "2026-12-17",
+  "ticker": "Physical Intelligence Unveils π1 Robot AI Model • Google Agrees to $1 Billion Settlement Over AI Use in Schools • OpenAI launches Skydive, a voice-powered computer control feature • Adobe Lets Photoshop and Lightroom Users Turn Off Generative AI • Not financial advice.",
   "items": [
     {
-      "slug": "anthropic-ai-agents-now-outnumber-its-employees",
-      "titel": "Anthropic: AI Agents Now Outnumber Its Employees",
+      "slug": "physical-intelligence-unveils-1-robot-ai-model",
+      "titel": "Physical Intelligence Unveils π1 Robot AI Model",
       "soort": "hoofd",
-      "href": "/2026-12-16/anthropic-ai-agents-now-outnumber-its-employees/"
+      "href": "/2026-12-17/physical-intelligence-unveils-1-robot-ai-model/"
     },
     {
-      "slug": "openai-claims-ai-proof-of-beal-s-conjecture",
-      "titel": "OpenAI Claims AI Proof of Beal's Conjecture",
+      "slug": "google-agrees-to-1-billion-settlement-over-ai-use-in-schools",
+      "titel": "Google Agrees to $1 Billion Settlement Over AI Use in Schools",
       "soort": "kop",
-      "href": "/2026-12-16/openai-claims-ai-proof-of-beal-s-conjecture/"
+      "href": "/2026-12-17/google-agrees-to-1-billion-settlement-over-ai-use-in-schools/"
     },
     {
-      "slug": "google-s-lyria-4-lets-you-co-produce-full-songs",
-      "titel": "Google's Lyria 4 Lets You Co-Produce Full Songs",
+      "slug": "openai-launches-skydive-a-voice-powered-computer-control-fea",
+      "titel": "OpenAI launches Skydive, a voice-powered computer control feature",
       "soort": "kop",
-      "href": "/2026-12-16/google-s-lyria-4-lets-you-co-produce-full-songs/"
+      "href": "/2026-12-17/openai-launches-skydive-a-voice-powered-computer-control-fea/"
     },
     {
-      "slug": "allstate-says-its-outage-was-caused-by-ai-driven-cyberattack",
-      "titel": "Allstate Says Its Outage Was Caused by AI-Driven Cyberattacks",
+      "slug": "adobe-lets-photoshop-and-lightroom-users-turn-off-generative",
+      "titel": "Adobe Lets Photoshop and Lightroom Users Turn Off Generative AI",
       "soort": "kop",
-      "href": "/2026-12-16/allstate-says-its-outage-was-caused-by-ai-driven-cyberattack/"
+      "href": "/2026-12-17/adobe-lets-photoshop-and-lightroom-users-turn-off-generative/"
     }
   ]
 };
