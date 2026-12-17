@@ -340,16 +340,11 @@ window.AUTO = {
   "arc2": {
    "leader": {
     "s": 95.8,
-    "d": "2026-11-17",
-    "n": "GPT-6.2 Astra (XHigh)",
+    "d": "2026-12-11",
+    "n": "GPT-6.3 Astra (Max)",
     "o": "OpenAI"
    },
-   "rising": {
-    "s": 93.8,
-    "d": "2026-11-18",
-    "n": "Gemini 4 Neon (Medium)",
-    "o": "Google DeepMind"
-   },
+   "rising": null,
    "history": [
     [
      "2024-07-18",
@@ -425,34 +420,34 @@ window.AUTO = {
     ]
    ],
    "unit": "%",
-   "count": 317
+   "count": 323
   },
   "hf": {
    "top": [
     {
      "n": "DeepSeek-V4.1-Flash-1214",
      "o": "deepseek-ai",
-     "likes": 3454
+     "likes": 3518
     },
     {
      "n": "Qwen4-35B-A3B",
      "o": "Qwen",
-     "likes": 10296
-    },
-    {
-     "n": "Qwen4-35B-A3B-Uncensored-GGUF",
-     "o": "AtomicChat",
-     "likes": 4130
+     "likes": 10352
     },
     {
      "n": "ACE-Music-V1-Flash",
      "o": "ACE-Music",
-     "likes": 1037
+     "likes": 1054
+    },
+    {
+     "n": "Qwen4-35B-A3B-Uncensored-GGUF",
+     "o": "AtomicChat",
+     "likes": 4158
     },
     {
      "n": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
      "o": "ISTA-DASLab",
-     "likes": 2406
+     "likes": 2424
     }
    ],
    "history": [
