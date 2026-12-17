@@ -4,31 +4,43 @@ window.AUTO = {
  "episodes": [
   {
    "date": "2026-12-17",
+   "time": "2026-12-17T14:00:04+00:00",
+   "kind": "episode",
    "title": "Physical Intelligence Just Released Robot AI",
    "youtube": "B2Dr-2AUVgg"
   },
   {
    "date": "2026-12-17",
+   "time": "2026-12-17T08:53:43+00:00",
+   "kind": "other",
    "title": "Claude Code: same 5 bugs fixed for $43.60 instead of $79.80 - tokensaver.ai",
    "youtube": "YqOhNHtvry0"
   },
   {
    "date": "2026-12-16",
+   "time": "2026-12-16T22:00:28+00:00",
+   "kind": "other",
    "title": "Claude Code: read files with 5.2× fewer tokens | tokensaver.ai",
    "youtube": "J5j-ocUTWR8"
   },
   {
    "date": "2026-12-16",
+   "time": "2026-12-16T21:40:13+00:00",
+   "kind": "short",
    "title": "Google DeepMind Debuts Gemini Live Duplex 1 #Shorts",
    "youtube": "8sxwB22Hdpc"
   },
   {
    "date": "2026-12-16",
+   "time": "2026-12-16T16:51:28+00:00",
+   "kind": "short",
    "title": "Google Lyria 4 turns your hums into full tracks #Shorts",
    "youtube": "uNfUoWrFGTQ"
   },
   {
    "date": "2026-12-16",
+   "time": "2026-12-16T14:14:13+00:00",
+   "kind": "episode",
    "title": "Anthropic Now Has 8 Agents for Every Employee",
    "youtube": "BKsR6e8ZXIw"
   }
@@ -420,7 +432,7 @@ window.AUTO = {
     {
      "n": "DeepSeek-V4.1-Flash-1214",
      "o": "deepseek-ai",
-     "likes": 3453
+     "likes": 3454
     },
     {
      "n": "Qwen4-35B-A3B",

@@ -252,8 +252,12 @@
   // Archive and latest episode from data.js (newest first)
   (function () {
     var seen = {}, list = (AUTO.episodes || []).concat(window.EPISODES || []).filter(function (e) {
-      if (seen[e.youtube]) return false; seen[e.youtube] = 1; return true;
-    }).sort(function (x, y) { return x.date < y.date ? 1 : -1; });
+      // Sponsor videos ("other") are not episodes: they stay off the news site.
+      if (seen[e.youtube] || e.kind === "other") return false; seen[e.youtube] = 1; return true;
+    }).sort(function (x, y) {
+      var a = x.time || x.date, b = y.time || y.date;
+      return a < b ? 1 : a > b ? -1 : 0;
+    });
     var ul = document.getElementById("eps");
     if (!list.length) return;
     document.getElementById("empty").hidden = true;
@@ -269,7 +273,8 @@
       var d = document.createElement("span"); d.className = "d"; d.textContent = fmt(ep.date);
       a.append(img, d, t); li.append(a); ul.append(li);
     });
-    var first = list[0];
+    // Latest episode: the newest news episode, not a Short.
+    var first = list.filter(function (e) { return !e.kind || e.kind === "episode"; })[0] || list[0];
     var f = document.createElement("iframe");
     f.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(first.youtube);
     f.title = first.title;

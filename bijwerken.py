@@ -55,19 +55,23 @@ def youtube(oud):
     for e in root.findall("a:entry", NS):
         vid = e.findtext("yt:videoId", "", NS)
         titel = e.findtext("a:title", "", NS)
-        datum = e.findtext("a:published", "", NS)[:10]
+        tijd = e.findtext("a:published", "", NS)
+        datum = tijd[:10]
         besch = e.findtext("m:group/m:description", "", NS)
         if not vid:
             continue
-        nieuw.append({"date": datum, "title": titel, "youtube": vid})
-        for v in verhalen(besch, datum):
+        bronnen = verhalen(besch, datum)
+        # A news episode lists its sources in the description; Shorts and sponsor videos do not.
+        soort = "episode" if bronnen else ("short" if "#shorts" in titel.lower() else "other")
+        nieuw.append({"date": datum, "time": tijd, "kind": soort, "title": titel, "youtube": vid})
+        for v in bronnen:
             if v.pop("hoofd", False):
                 v = {"title": titel, "source": v["src"], "url": v["url"], "date": datum}
             nieuws.append(v)
     # The feed holds only the last 15 videos: keep older episodes from the previous run.
     gezien = {x["youtube"] for x in nieuw}
     alle = nieuw + [x for x in oud.get("episodes", []) if x["youtube"] not in gezien]
-    alle.sort(key=lambda x: x["date"], reverse=True)
+    alle.sort(key=lambda x: x.get("time") or x["date"], reverse=True)
     print(f"youtube: {len(alle)} episodes, {len(nieuws)} news items")
     return alle, (nieuws[:10] or oud.get("news", []))
 
