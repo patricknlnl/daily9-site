@@ -3,6 +3,16 @@ window.AUTO = {
  "updated": "2026-12-17",
  "episodes": [
   {
+   "date": "2026-12-17",
+   "title": "Physical Intelligence Just Released Robot AI",
+   "youtube": "B2Dr-2AUVgg"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Claude Code: same 5 bugs fixed for $43.60 instead of $79.80 - tokensaver.ai",
+   "youtube": "YqOhNHtvry0"
+  },
+  {
    "date": "2026-12-16",
    "title": "Claude Code: read files with 5.2× fewer tokens | tokensaver.ai",
    "youtube": "J5j-ocUTWR8"
@@ -24,6 +34,30 @@ window.AUTO = {
   }
  ],
  "news": [
+  {
+   "title": "Physical Intelligence Just Released Robot AI",
+   "source": "The AI Insider",
+   "url": "https://theaiinsider.tech/2026/12/17/physical-intelligence-unveils-%cf%801-robot-ai-model-raises-1-5b-at-20-6b-valuation/",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Google agrees to one billion dollar settlement",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "OpenAI launches Skydive computer control",
+   "source": "Axios",
+   "url": "https://openai.com/index/meet-skydive/",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Adobe lets users disable generative AI",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+   "date": "2026-12-17"
+  },
   {
    "title": "Anthropic Now Has 8 Agents for Every Employee",
    "source": "Anthropic Institute",
@@ -58,30 +92,6 @@ window.AUTO = {
    "title": "Google begins rolling out Gemini Agent to free users",
    "source": "Android Central",
    "url": "https://www.androidcentral.com/apps-software/ai/googles-new-gemini-agent-handles-your-errands-for-free-and-its-coming-for-chatgpt-and-claude",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "More Than One-Third of Investors Consult AI Before Big Financial Decisions",
-   "source": "PwC",
-   "url": "https://www.pwc.com/gx/en/news-room/press-releases/2026/investors-consult-with-ai-before-major-financial-decision.html",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Meta researchers present a model that reconstructs viewed images from brain activity",
-   "source": "Le Monde",
-   "url": "https://www.lemonde.fr/en/science/article/2026/12/15/meta-strives-to-transcribe-what-our-brain-sees-into-video-with-universal-ai-neuroscience-model_6804481_10.html",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "$200 Billion of AI Chips Reportedly Wait for Power",
-   "source": "Chip Dispatch",
-   "url": "https://theinference.org/article/sixth-street-s-waxman-200-billion-of-ai-chips-are-sitting-in-warehouses",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "UK Regulator Orders WhatsApp to Allow Rival AI Agents",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
    "date": "2026-12-16"
   }
  ],
@@ -410,27 +420,27 @@ window.AUTO = {
     {
      "n": "DeepSeek-V4.1-Flash-1214",
      "o": "deepseek-ai",
-     "likes": 3291
+     "likes": 3453
     },
     {
      "n": "Qwen4-35B-A3B",
      "o": "Qwen",
-     "likes": 10183
+     "likes": 10296
     },
     {
      "n": "Qwen4-35B-A3B-Uncensored-GGUF",
      "o": "AtomicChat",
-     "likes": 4047
-    },
-    {
-     "n": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
-     "o": "ISTA-DASLab",
-     "likes": 2370
+     "likes": 4130
     },
     {
      "n": "ACE-Music-V1-Flash",
      "o": "ACE-Music",
-     "likes": 988
+     "likes": 1037
+    },
+    {
+     "n": "Qwen4-35B-A3B-GSQ-RCO-GGUF",
+     "o": "ISTA-DASLab",
+     "likes": 2406
     }
    ],
    "history": [
