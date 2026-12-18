@@ -1,30 +1,30 @@
 window.TODAY = {
-  "dag": "2026-12-17",
-  "ticker": "Physical Intelligence Unveils π1 Robot AI Model • Google Agrees to $1 Billion Settlement Over AI Use in Schools • OpenAI launches Skydive, a voice-powered computer control feature • Adobe Lets Photoshop and Lightroom Users Turn Off Generative AI • Not financial advice.",
+  "dag": "2026-12-18",
+  "ticker": "Anthropic's Claude Agents Propose Hundreds of Biology Discoveries • Major retailers pull AI chatbot toys after safety tests • Claude adds voice dictation, voice task triggers and live translation • Thinking Machines Launches Real-Time 'Always On' Inkling Interaction Model • Not financial advice.",
   "items": [
     {
-      "slug": "physical-intelligence-unveils-1-robot-ai-model",
-      "titel": "Physical Intelligence Unveils π1 Robot AI Model",
+      "slug": "anthropic-s-claude-agents-propose-hundreds-of-biology-discov",
+      "titel": "Anthropic's Claude Agents Propose Hundreds of Biology Discoveries",
       "soort": "hoofd",
-      "href": "/2026-12-17/physical-intelligence-unveils-1-robot-ai-model/"
+      "href": "/2026-12-18/anthropic-s-claude-agents-propose-hundreds-of-biology-discov/"
     },
     {
-      "slug": "google-agrees-to-1-billion-settlement-over-ai-use-in-schools",
-      "titel": "Google Agrees to $1 Billion Settlement Over AI Use in Schools",
+      "slug": "major-retailers-pull-ai-chatbot-toys-after-safety-tests",
+      "titel": "Major retailers pull AI chatbot toys after safety tests",
       "soort": "kop",
-      "href": "/2026-12-17/google-agrees-to-1-billion-settlement-over-ai-use-in-schools/"
+      "href": "/2026-12-18/major-retailers-pull-ai-chatbot-toys-after-safety-tests/"
     },
     {
-      "slug": "openai-launches-skydive-a-voice-powered-computer-control-fea",
-      "titel": "OpenAI launches Skydive, a voice-powered computer control feature",
+      "slug": "claude-adds-voice-dictation-voice-task-triggers-and-live-tra",
+      "titel": "Claude adds voice dictation, voice task triggers and live translation",
       "soort": "kop",
-      "href": "/2026-12-17/openai-launches-skydive-a-voice-powered-computer-control-fea/"
+      "href": "/2026-12-18/claude-adds-voice-dictation-voice-task-triggers-and-live-tra/"
     },
     {
-      "slug": "adobe-lets-photoshop-and-lightroom-users-turn-off-generative",
-      "titel": "Adobe Lets Photoshop and Lightroom Users Turn Off Generative AI",
+      "slug": "thinking-machines-launches-real-time-always-on-inkling-inter",
+      "titel": "Thinking Machines Launches Real-Time 'Always On' Inkling Interaction Model",
       "soort": "kop",
-      "href": "/2026-12-17/adobe-lets-photoshop-and-lightroom-users-turn-off-generative/"
+      "href": "/2026-12-18/thinking-machines-launches-real-time-always-on-inkling-inter/"
     }
   ]
 };
