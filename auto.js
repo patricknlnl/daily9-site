@@ -3,6 +3,13 @@ window.AUTO = {
  "updated": "2026-12-18",
  "episodes": [
   {
+   "date": "2026-12-18",
+   "time": "2026-12-18T18:52:41+00:00",
+   "kind": "episode",
+   "title": "Anthropic's AI Proposes 270 Biology Ideas",
+   "youtube": "c2mqJy2-Bf8"
+  },
+  {
    "date": "2026-12-17",
    "time": "2026-12-17T14:00:04+00:00",
    "kind": "episode",
@@ -47,70 +54,70 @@ window.AUTO = {
  ],
  "news": [
   {
-   "title": "Physical Intelligence Just Released Robot AI",
-   "source": "The AI Insider",
-   "url": "https://theaiinsider.tech/2026/12/17/physical-intelligence-unveils-%cf%801-robot-ai-model-raises-1-5b-at-20-6b-valuation/",
-   "date": "2026-12-17"
+   "title": "Anthropic's AI Proposes 270 Biology Ideas",
+   "source": "Anthropic",
+   "url": "https://www.anthropic.com/conjectures",
+   "date": "2026-12-18"
   },
   {
-   "title": "Google agrees to one billion dollar settlement",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools",
-   "date": "2026-12-17"
+   "title": "Retailers pull AI chatbot toys",
+   "source": "Associated Press",
+   "url": "https://apnews.com/article/136f07eec327f3bedce3e30873ad2bfc",
+   "date": "2026-12-18"
   },
   {
-   "title": "OpenAI launches Skydive computer control",
-   "source": "Axios",
-   "url": "https://openai.com/index/meet-skydive/",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Adobe lets users disable generative AI",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-   "date": "2026-12-17"
-  },
-  {
-   "title": "Anthropic Now Has 8 Agents for Every Employee",
-   "source": "Anthropic Institute",
-   "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-   "date": "2026-12-16"
-  },
-  {
-   "title": "Allstate blames AI-driven cyberattacks for outage",
+   "title": "Claude adds voice tasks and translation",
    "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-   "date": "2026-12-16"
+   "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+   "date": "2026-12-18"
   },
   {
-   "title": "AI Turns Heart MRI Scans Into 3D Movies of 78,000 People",
-   "source": "News-Medical",
-   "url": "https://www.news-medical.net/news/20261214/Motion-capture-technology-and-AI-turn-MRI-scans-into-3D-movies-of-the-heart.aspx",
-   "date": "2026-12-16"
+   "title": "Thinking Machines launches always-on Inkling",
+   "source": "Thinking Machines Lab",
+   "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+   "date": "2026-12-18"
   },
   {
-   "title": "Google study: scientists using AI save 8 hours weekly",
+   "title": "OpenAI Report: ChatGPT Has 1.2 Billion Weekly Users",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/pbc-impact-report-2026/",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Google Releases Open Medical AI Model That Runs Offline on Phones",
    "source": "Google",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-   "date": "2026-12-16"
+   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "date": "2026-12-18"
   },
   {
-   "title": "Claude Now Lets You Create Widgets on iOS and Android",
+   "title": "Mistral Releases Open-Weight Flash 5 and Nano Models",
    "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-   "date": "2026-12-16"
+   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "date": "2026-12-18"
   },
   {
-   "title": "Google begins rolling out Gemini Agent to free users",
-   "source": "Android Central",
-   "url": "https://www.androidcentral.com/apps-software/ai/googles-new-gemini-agent-handles-your-errands-for-free-and-its-coming-for-chatgpt-and-claude",
-   "date": "2026-12-16"
+   "title": "Reuters: US rules may limit chip rental to Chinese firms",
+   "source": "Finimize",
+   "url": "https://finimize.com/content/us-moves-to-close-a-data-center-loophole-for-chinese-ai",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Perplexity Launches Coding Agent That Switches Between Rival AI Models",
+   "source": "Perplexity",
+   "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+   "date": "2026-12-18"
+  },
+  {
+   "title": "Grafana Makes AI Agent Monitoring Generally Available",
+   "source": "InfoQ",
+   "url": "https://infoq.com/news/2026/12/grafana-ai-agent-observability",
+   "date": "2026-12-18"
   }
  ],
  "boards": {
   "eci": {
    "leader": {
-    "s": 175.1,
+    "s": 174.7,
     "d": "2026-12-11",
     "n": "GPT-6.3 Astra",
     "o": "OpenAI"
@@ -119,7 +126,7 @@ window.AUTO = {
    "history": [
     [
      "2023-02-24",
-     102.0
+     101.8
     ],
     [
      "2023-03-14",
@@ -127,7 +134,7 @@ window.AUTO = {
     ],
     [
      "2024-01-25",
-     124.9
+     124.8
     ],
     [
      "2024-02-29",
@@ -135,7 +142,7 @@ window.AUTO = {
     ],
     [
      "2024-04-09",
-     126.0
+     125.9
     ],
     [
      "2024-05-13",
@@ -147,11 +154,11 @@ window.AUTO = {
     ],
     [
      "2024-09-12",
-     135.3
+     135.4
     ],
     [
      "2024-12-17",
-     141.2
+     141.3
     ],
     [
      "2025-03-31",
@@ -171,7 +178,7 @@ window.AUTO = {
     ],
     [
      "2025-10-07",
-     151.4
+     151.3
     ],
     [
      "2025-11-18",
@@ -179,43 +186,43 @@ window.AUTO = {
     ],
     [
      "2025-12-11",
-     157.3
+     157.4
     ],
     [
      "2026-03-05",
-     160.2
+     160.3
     ],
     [
      "2026-04-23",
-     162.6
+     162.8
     ],
     [
      "2026-06-09",
-     163.7
+     164.0
     ],
     [
      "2026-07-24",
-     164.1
+     164.4
     ],
     [
      "2026-09-01",
-     166.1
+     166.4
     ],
     [
      "2026-09-03",
-     168.7
+     169.1
     ],
     [
      "2026-11-09",
-     172.1
+     172.5
     ],
     [
      "2026-12-11",
-     175.1
+     174.7
     ]
    ],
    "unit": "",
-   "count": 272
+   "count": 273
   },
   "swe": {
    "leader": {
@@ -420,34 +427,34 @@ window.AUTO = {
     ]
    ],
    "unit": "%",
-   "count": 321
+   "count": 322
   },
   "hf": {
    "top": [
     {
      "n": "DeepSeek-V4.1-Flash-1214",
      "o": "deepseek-ai",
-     "likes": 3599
+     "likes": 3745
     },
     {
      "n": "Qwen4-35B-A3B",
      "o": "Qwen",
-     "likes": 10430
-    },
-    {
-     "n": "ACE-Music-V1-Flash",
-     "o": "ACE-Music",
-     "likes": 1090
+     "likes": 10513
     },
     {
      "n": "NemoChonk-Nano-95B-A7B-Preview",
      "o": "mistralai",
-     "likes": 805
+     "likes": 1349
+    },
+    {
+     "n": "ACE-Music-V1-Flash",
+     "o": "ACE-Music",
+     "likes": 1113
     },
     {
      "n": "Qwen4-35B-A3B-Uncensored-GGUF",
      "o": "AtomicChat",
-     "likes": 4216
+     "likes": 4219
     }
    ],
    "history": [
