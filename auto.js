@@ -1,7 +1,14 @@
 // Written by bijwerken.py every day. Do not edit by hand: changes are overwritten.
 window.AUTO = {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "episodes": [
+  {
+   "date": "2026-12-18",
+   "time": "2026-12-18T20:34:16+00:00",
+   "kind": "short",
+   "title": "Some AI chatbot toys got pulled. Would your AI pass? #Shorts",
+   "youtube": "S788259nZvg"
+  },
   {
    "date": "2026-12-18",
    "time": "2026-12-18T18:52:41+00:00",
@@ -434,27 +441,27 @@ window.AUTO = {
     {
      "n": "DeepSeek-V4.1-Flash-1214",
      "o": "deepseek-ai",
-     "likes": 3755
-    },
-    {
-     "n": "Qwen4-35B-A3B",
-     "o": "Qwen",
-     "likes": 10527
+     "likes": 3821
     },
     {
      "n": "NemoChonk-Nano-95B-A7B-Preview",
      "o": "mistralai",
-     "likes": 1370
+     "likes": 1473
+    },
+    {
+     "n": "Qwen4-35B-A3B",
+     "o": "Qwen",
+     "likes": 10588
     },
     {
      "n": "ACE-Music-V1-Flash",
      "o": "ACE-Music",
-     "likes": 1115
+     "likes": 1147
     },
     {
      "n": "Qwen4-35B-A3B-Uncensored-GGUF",
      "o": "AtomicChat",
-     "likes": 4220
+     "likes": 4265
     }
    ],
    "history": [
@@ -488,6 +495,10 @@ window.AUTO = {
     ],
     [
      "2026-12-18",
+     "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    ],
+    [
+     "2026-12-19",
      "deepseek-ai/DeepSeek-V4.1-Flash-1214"
     ]
    ]
