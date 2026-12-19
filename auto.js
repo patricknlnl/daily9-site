@@ -3,6 +3,13 @@ window.AUTO = {
  "updated": "2026-12-19",
  "episodes": [
   {
+   "date": "2026-12-19",
+   "time": "2026-12-19T17:09:38+00:00",
+   "kind": "episode",
+   "title": "ChatGPT Can Now See What You See",
+   "youtube": "Im8WHJunJsw"
+  },
+  {
    "date": "2026-12-18",
    "time": "2026-12-18T20:34:16+00:00",
    "kind": "short",
@@ -61,6 +68,24 @@ window.AUTO = {
  ],
  "news": [
   {
+   "title": "ChatGPT Can Now See What You See",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "AI helps rebuild ancient Babylonian poem",
+   "source": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-use-ai-to-piece-together-a-millennia-old-babylonian-text-120-recovered-lines-suggest-the-epic-may-be-propaganda",
+   "date": "2026-12-19"
+  },
+  {
+   "title": "Floating AI data center heads to Norway",
+   "source": "Associated Press",
+   "url": "https://apnews.com/article/890be6683b01f580bd3e483c4ff93b82",
+   "date": "2026-12-19"
+  },
+  {
    "title": "Anthropic's AI Proposes 270 Biology Ideas",
    "source": "Anthropic",
    "url": "https://www.anthropic.com/conjectures",
@@ -100,24 +125,6 @@ window.AUTO = {
    "title": "Mistral Releases Open-Weight Flash 5 and Nano Models",
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Reuters: US rules may limit chip rental to Chinese firms",
-   "source": "Finimize",
-   "url": "https://finimize.com/content/us-moves-to-close-a-data-center-loophole-for-chinese-ai",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Perplexity Launches Coding Agent That Switches Between Rival AI Models",
-   "source": "Perplexity",
-   "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Grafana Makes AI Agent Monitoring Generally Available",
-   "source": "InfoQ",
-   "url": "https://infoq.com/news/2026/12/grafana-ai-agent-observability",
    "date": "2026-12-18"
   }
  ],
@@ -441,27 +448,27 @@ window.AUTO = {
     {
      "n": "DeepSeek-V4.1-Flash-1214",
      "o": "deepseek-ai",
-     "likes": 3821
+     "likes": 3999
     },
     {
      "n": "NemoChonk-Nano-95B-A7B-Preview",
      "o": "mistralai",
-     "likes": 1473
+     "likes": 1676
     },
     {
      "n": "Qwen4-35B-A3B",
      "o": "Qwen",
-     "likes": 10588
+     "likes": 10676
+    },
+    {
+     "n": "Muse-Glimmer-1.5-30B",
+     "o": "meta-models",
+     "likes": 670
     },
     {
      "n": "ACE-Music-V1-Flash",
      "o": "ACE-Music",
-     "likes": 1147
-    },
-    {
-     "n": "Qwen4-35B-A3B-Uncensored-GGUF",
-     "o": "AtomicChat",
-     "likes": 4265
+     "likes": 1189
     }
    ],
    "history": [
