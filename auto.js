@@ -3,6 +3,13 @@ window.AUTO = {
  "updated": "2026-12-20",
  "episodes": [
   {
+   "date": "2026-12-20",
+   "time": "2026-12-20T16:31:30+00:00",
+   "kind": "episode",
+   "title": "Nvidia Wants to Rent, Not Sell, AI Servers",
+   "youtube": "65Y5xocwjb8"
+  },
+  {
    "date": "2026-12-19",
    "time": "2026-12-19T17:09:38+00:00",
    "kind": "episode",
@@ -68,6 +75,30 @@ window.AUTO = {
  ],
  "news": [
   {
+   "title": "Nvidia Wants to Rent, Not Sell, AI Servers",
+   "source": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "AI pieces shredded documents back together",
+   "source": "TechRadar",
+   "url": "https://www.techradar.com/ai-platforms-assistants/openais-gpt-6-3-astra-has-helped-reconstruct-182-shredded-epstein-documents-that-stumped-the-fbi-and-the-implications-go-far-beyond-the-epstein-case",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Meta links Muse chats to Instagram",
+   "source": "Axios via mlq.ai",
+   "url": "https://mlq.ai/news/meta-will-let-muse-share-users-interests-with-facebook-and-instagram/",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "Safety researchers leave Anthropic and Google",
+   "source": "ibtimes.com",
+   "url": "https://www.ibtimes.com/more-researchers-are-quitting-anthropic-google-warning-about-where-ai-headed-escalate-3807369",
+   "date": "2026-12-20"
+  },
+  {
    "title": "ChatGPT Can Now See What You See",
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
@@ -101,30 +132,6 @@ window.AUTO = {
    "title": "Claude adds voice tasks and translation",
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Thinking Machines launches always-on Inkling",
-   "source": "Thinking Machines Lab",
-   "url": "https://thinkingmachines.ai/news/inkling-interaction/",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "OpenAI Report: ChatGPT Has 1.2 Billion Weekly Users",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/pbc-impact-report-2026/",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Google Releases Open Medical AI Model That Runs Offline on Phones",
-   "source": "Google",
-   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Mistral Releases Open-Weight Flash 5 and Nano Models",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
    "date": "2026-12-18"
   }
  ],
@@ -448,27 +455,27 @@ window.AUTO = {
     {
      "n": "DeepSeek-V4.1-Flash-1214",
      "o": "deepseek-ai",
-     "likes": 4071
+     "likes": 4244
     },
     {
      "n": "NemoChonk-Nano-95B-A7B-Preview",
      "o": "mistralai",
-     "likes": 1751
+     "likes": 1909
     },
     {
      "n": "Qwen4-35B-A3B",
      "o": "Qwen",
-     "likes": 10742
+     "likes": 10875
     },
     {
      "n": "Muse-Glimmer-1.5-30B",
      "o": "meta-models",
-     "likes": 778
+     "likes": 994
     },
     {
      "n": "NemoChonk-Flash-422B-A24B-Preview",
      "o": "mistralai",
-     "likes": 648
+     "likes": 701
     }
    ],
    "history": [
