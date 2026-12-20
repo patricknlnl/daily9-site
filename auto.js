@@ -1,6 +1,6 @@
 // Written by bijwerken.py every day. Do not edit by hand: changes are overwritten.
 window.AUTO = {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "episodes": [
   {
    "date": "2026-12-19",
@@ -448,27 +448,27 @@ window.AUTO = {
     {
      "n": "DeepSeek-V4.1-Flash-1214",
      "o": "deepseek-ai",
-     "likes": 4005
+     "likes": 4071
     },
     {
      "n": "NemoChonk-Nano-95B-A7B-Preview",
      "o": "mistralai",
-     "likes": 1682
+     "likes": 1751
     },
     {
      "n": "Qwen4-35B-A3B",
      "o": "Qwen",
-     "likes": 10680
+     "likes": 10742
     },
     {
      "n": "Muse-Glimmer-1.5-30B",
      "o": "meta-models",
-     "likes": 682
+     "likes": 778
     },
     {
-     "n": "ACE-Music-V1-Flash",
-     "o": "ACE-Music",
-     "likes": 1189
+     "n": "NemoChonk-Flash-422B-A24B-Preview",
+     "o": "mistralai",
+     "likes": 648
     }
    ],
    "history": [
@@ -506,6 +506,10 @@ window.AUTO = {
     ],
     [
      "2026-12-19",
+     "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    ],
+    [
+     "2026-12-20",
      "deepseek-ai/DeepSeek-V4.1-Flash-1214"
     ]
    ]
