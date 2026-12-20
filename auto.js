@@ -455,22 +455,22 @@ window.AUTO = {
     {
      "n": "DeepSeek-V4.1-Flash-1214",
      "o": "deepseek-ai",
-     "likes": 4244
+     "likes": 4252
     },
     {
      "n": "NemoChonk-Nano-95B-A7B-Preview",
      "o": "mistralai",
-     "likes": 1909
+     "likes": 1915
     },
     {
      "n": "Qwen4-35B-A3B",
      "o": "Qwen",
-     "likes": 10875
+     "likes": 10879
     },
     {
      "n": "Muse-Glimmer-1.5-30B",
      "o": "meta-models",
-     "likes": 994
+     "likes": 998
     },
     {
      "n": "NemoChonk-Flash-422B-A24B-Preview",
