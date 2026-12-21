@@ -477,27 +477,27 @@ window.AUTO = {
     {
      "n": "NemoChonk-Nano-95B-A7B-Preview",
      "o": "mistralai",
-     "likes": 2194
+     "likes": 2200
     },
     {
      "n": "DeepSeek-V4.1-Flash-1214",
      "o": "deepseek-ai",
-     "likes": 4515
+     "likes": 4518
     },
     {
      "n": "Muse-Glimmer-1.5-30B",
      "o": "meta-models",
-     "likes": 1294
+     "likes": 1299
     },
     {
      "n": "Qwen4-35B-A3B",
      "o": "Qwen",
-     "likes": 11080
+     "likes": 11083
     },
     {
      "n": "NemoChonk-Flash-422B-A24B-Preview",
      "o": "mistralai",
-     "likes": 800
+     "likes": 803
     }
    ],
    "history": [
