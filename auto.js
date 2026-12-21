@@ -3,6 +3,20 @@ window.AUTO = {
  "updated": "2026-12-21",
  "episodes": [
   {
+   "date": "2026-12-21",
+   "time": "2026-12-21T18:12:24+00:00",
+   "kind": "other",
+   "title": "OpenAI's experimental AI model unexpectedly trained a 'daughter'",
+   "youtube": "i5ISZH59G38"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "2026-12-21T15:19:02+00:00",
+   "kind": "episode",
+   "title": "AI Agents Sent to Catch Scammers",
+   "youtube": "Qlp4lgMShHc"
+  },
+  {
    "date": "2026-12-20",
    "time": "2026-12-20T16:31:30+00:00",
    "kind": "episode",
@@ -75,6 +89,54 @@ window.AUTO = {
  ],
  "news": [
   {
+   "title": "AI Agents Sent to Catch Scammers",
+   "source": "Associated Press",
+   "url": "https://apnews.com/article/02bea52307d189af8da8084d089d2378",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Science names AI math breakthrough",
+   "source": "Interesting Engineering",
+   "url": "https://interestingengineering.com/ai-robotics/science-breakthrough-ai-mathematics-riemann-hypothesis",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Nadella questions AI cyber defense pricing",
+   "source": "Associated Press",
+   "url": "https://apnews.com/article/44c3bf347f455001c8d15725333e6984",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "OpenAI solves million-dollar math problem",
+   "source": "Scientific American",
+   "url": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Anthropic Tops $2 Trillion Market Value Before Nasdaq 100 Entry",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/anthropic-2-trillion-market-cap-nasdaq-100-daniela-amodei-richest-self-made-woman",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "AI Identifies Artist Behind Unsigned 1808 Canoe-Trip Sketchbook in 22 Minutes",
+   "source": "Engadget",
+   "url": "https://www.engadget.com/2345312/how-ai-solved-200-year-old-art-mystery/",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "EY survey: 95% of workers use AI, few jobs redesigned",
+   "source": "EY",
+   "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+   "date": "2026-12-21"
+  },
+  {
+   "title": "Chalamet closes SNL with a plea for AI guardrails",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-snl-curtain-guardrails-ai",
+   "date": "2026-12-21"
+  },
+  {
    "title": "Nvidia Wants to Rent, Not Sell, AI Servers",
    "source": "Tom's Hardware",
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership",
@@ -85,89 +147,41 @@ window.AUTO = {
    "source": "TechRadar",
    "url": "https://www.techradar.com/ai-platforms-assistants/openais-gpt-6-3-astra-has-helped-reconstruct-182-shredded-epstein-documents-that-stumped-the-fbi-and-the-implications-go-far-beyond-the-epstein-case",
    "date": "2026-12-20"
-  },
-  {
-   "title": "Meta links Muse chats to Instagram",
-   "source": "Axios via mlq.ai",
-   "url": "https://mlq.ai/news/meta-will-let-muse-share-users-interests-with-facebook-and-instagram/",
-   "date": "2026-12-20"
-  },
-  {
-   "title": "Safety researchers leave Anthropic and Google",
-   "source": "ibtimes.com",
-   "url": "https://www.ibtimes.com/more-researchers-are-quitting-anthropic-google-warning-about-where-ai-headed-escalate-3807369",
-   "date": "2026-12-20"
-  },
-  {
-   "title": "ChatGPT Can Now See What You See",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-   "date": "2026-12-19"
-  },
-  {
-   "title": "AI helps rebuild ancient Babylonian poem",
-   "source": "Tom's Hardware",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-use-ai-to-piece-together-a-millennia-old-babylonian-text-120-recovered-lines-suggest-the-epic-may-be-propaganda",
-   "date": "2026-12-19"
-  },
-  {
-   "title": "Floating AI data center heads to Norway",
-   "source": "Associated Press",
-   "url": "https://apnews.com/article/890be6683b01f580bd3e483c4ff93b82",
-   "date": "2026-12-19"
-  },
-  {
-   "title": "Anthropic's AI Proposes 270 Biology Ideas",
-   "source": "Anthropic",
-   "url": "https://www.anthropic.com/conjectures",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Retailers pull AI chatbot toys",
-   "source": "Associated Press",
-   "url": "https://apnews.com/article/136f07eec327f3bedce3e30873ad2bfc",
-   "date": "2026-12-18"
-  },
-  {
-   "title": "Claude adds voice tasks and translation",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-   "date": "2026-12-18"
   }
  ],
  "boards": {
   "eci": {
    "leader": {
-    "s": 174.7,
-    "d": "2026-12-11",
-    "n": "GPT-6.3 Astra",
+    "s": 177.4,
+    "d": "2026-12-21",
+    "n": "GPT Ada",
     "o": "OpenAI"
    },
    "rising": null,
    "history": [
     [
      "2023-02-24",
-     101.8
+     100.7
     ],
     [
      "2023-03-14",
-     121.6
+     122.8
     ],
     [
      "2024-01-25",
-     124.8
+     125.0
     ],
     [
      "2024-02-29",
-     125.7
-    ],
-    [
-     "2024-04-09",
      125.9
     ],
     [
+     "2024-04-09",
+     126.3
+    ],
+    [
      "2024-05-13",
-     128.1
+     128.6
     ],
     [
      "2024-06-20",
@@ -175,23 +189,27 @@ window.AUTO = {
     ],
     [
      "2024-09-12",
-     135.4
+     135.2
     ],
     [
      "2024-12-17",
+     141.1
+    ],
+    [
+     "2025-02-24",
      141.3
     ],
     [
      "2025-03-31",
-     144.1
+     144.3
     ],
     [
      "2025-04-16",
-     147.0
+     146.9
     ],
     [
      "2025-06-10",
-     147.4
+     147.3
     ],
     [
      "2025-08-07",
@@ -199,51 +217,55 @@ window.AUTO = {
     ],
     [
      "2025-10-07",
-     151.3
+     151.5
     ],
     [
      "2025-11-18",
-     153.0
+     152.7
     ],
     [
      "2025-12-11",
-     157.4
+     157.2
     ],
     [
      "2026-03-05",
-     160.3
+     160.2
     ],
     [
      "2026-04-23",
-     162.8
+     163.0
     ],
     [
      "2026-06-09",
-     164.0
+     163.6
     ],
     [
      "2026-07-24",
-     164.4
+     164.2
     ],
     [
      "2026-09-01",
-     166.4
+     166.2
     ],
     [
      "2026-09-03",
-     169.1
+     169.4
     ],
     [
      "2026-11-09",
-     172.5
+     172.1
     ],
     [
      "2026-12-11",
-     174.7
+     174.8
+    ],
+    [
+     "2026-12-21",
+     177.4
     ]
    ],
    "unit": "",
-   "count": 273
+   "count": 289
   },
   "swe": {
    "leader": {
@@ -453,29 +475,29 @@ window.AUTO = {
   "hf": {
    "top": [
     {
-     "n": "DeepSeek-V4.1-Flash-1214",
-     "o": "deepseek-ai",
-     "likes": 4311
-    },
-    {
      "n": "NemoChonk-Nano-95B-A7B-Preview",
      "o": "mistralai",
-     "likes": 1988
+     "likes": 2194
     },
     {
-     "n": "Qwen4-35B-A3B",
-     "o": "Qwen",
-     "likes": 10926
+     "n": "DeepSeek-V4.1-Flash-1214",
+     "o": "deepseek-ai",
+     "likes": 4515
     },
     {
      "n": "Muse-Glimmer-1.5-30B",
      "o": "meta-models",
-     "likes": 1080
+     "likes": 1294
+    },
+    {
+     "n": "Qwen4-35B-A3B",
+     "o": "Qwen",
+     "likes": 11080
     },
     {
      "n": "NemoChonk-Flash-422B-A24B-Preview",
      "o": "mistralai",
-     "likes": 737
+     "likes": 800
     }
    ],
    "history": [
@@ -521,7 +543,7 @@ window.AUTO = {
     ],
     [
      "2026-12-21",
-     "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+     "mistralai/NemoChonk-Nano-95B-A7B-Preview"
     ]
    ]
   }
