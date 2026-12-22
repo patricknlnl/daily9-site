@@ -3,6 +3,13 @@ window.AUTO = {
  "updated": "2026-12-22",
  "episodes": [
   {
+   "date": "2026-12-22",
+   "time": "2026-12-22T19:22:06+00:00",
+   "kind": "episode",
+   "title": "Anthropic's New Claude Opus 5.6 Takes the Top Spot",
+   "youtube": "IYm94Eh_B_o"
+  },
+  {
    "date": "2026-12-21",
    "time": "2026-12-21T18:12:24+00:00",
    "kind": "other",
@@ -89,6 +96,30 @@ window.AUTO = {
  ],
  "news": [
   {
+   "title": "Anthropic's New Claude Opus 5.6 Takes the Top Spot",
+   "source": "Anthropic via cnbc.com",
+   "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Amazon brings shopping to Instinct",
+   "source": "Amazon",
+   "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OpenAI opens Voyager with GPT-Ada",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/voyager/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "OpenAI agents hold a virtual wedding",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+   "date": "2026-12-22"
+  },
+  {
    "title": "AI Agents Sent to Catch Scammers",
    "source": "Associated Press",
    "url": "https://apnews.com/article/02bea52307d189af8da8084d089d2378",
@@ -123,30 +154,6 @@ window.AUTO = {
    "source": "Engadget",
    "url": "https://www.engadget.com/2345312/how-ai-solved-200-year-old-art-mystery/",
    "date": "2026-12-21"
-  },
-  {
-   "title": "EY survey: 95% of workers use AI, few jobs redesigned",
-   "source": "EY",
-   "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-   "date": "2026-12-21"
-  },
-  {
-   "title": "Chalamet closes SNL with a plea for AI guardrails",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-snl-curtain-guardrails-ai",
-   "date": "2026-12-21"
-  },
-  {
-   "title": "Nvidia Wants to Rent, Not Sell, AI Servers",
-   "source": "Tom's Hardware",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership",
-   "date": "2026-12-20"
-  },
-  {
-   "title": "AI pieces shredded documents back together",
-   "source": "TechRadar",
-   "url": "https://www.techradar.com/ai-platforms-assistants/openais-gpt-6-3-astra-has-helped-reconstruct-182-shredded-epstein-documents-that-stumped-the-fbi-and-the-implications-go-far-beyond-the-epstein-case",
-   "date": "2026-12-20"
   }
  ],
  "boards": {
@@ -477,27 +484,27 @@ window.AUTO = {
     {
      "n": "NemoChonk-Nano-95B-A7B-Preview",
      "o": "mistralai",
-     "likes": 2238
-    },
-    {
-     "n": "DeepSeek-V4.1-Flash-1214",
-     "o": "deepseek-ai",
-     "likes": 4557
+     "likes": 2364
     },
     {
      "n": "Muse-Glimmer-1.5-30B",
      "o": "meta-models",
-     "likes": 1337
+     "likes": 1454
+    },
+    {
+     "n": "DeepSeek-V4.1-Flash-1214",
+     "o": "deepseek-ai",
+     "likes": 4668
     },
     {
      "n": "Qwen4-35B-A3B",
      "o": "Qwen",
-     "likes": 11127
+     "likes": 11260
     },
     {
-     "n": "NemoChonk-Flash-422B-A24B-Preview",
-     "o": "mistralai",
-     "likes": 825
+     "n": "Nemotron-Labs-Cascade-3-30B-A3B",
+     "o": "nvidia",
+     "likes": 820
     }
    ],
    "history": [
