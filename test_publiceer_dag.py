@@ -95,6 +95,43 @@ class PublishTest(unittest.TestCase):
         self.assertEqual(self.commits(), before)
         self.assertIn("dagpaginas.py", result.stderr)
 
+    def commit_vandaag(self):
+        # vandaag.js staat in de repo zoals het na een eerdere uitgave is
+        with open(os.path.join(self.clone, "vandaag.js"), "w", encoding="utf-8") as f:
+            f.write("oud\n")
+        git(self.clone, "add", "--", "vandaag.js")
+        git(self.clone, "commit", "-q", "-m", "vandaag")
+        git(self.clone, "push", "-q", "origin", "main")
+
+    def test_changed_vandaag_js_does_not_block_push(self):
+        self.commit_vandaag()
+        with open(os.path.join(self.clone, "vandaag.js"), "w", encoding="utf-8") as f:
+            f.write("lokaal gewijzigd\n")
+        before = self.commits()
+        result = self.publish("--push")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual(self.commits(), before + 1)
+        files = git(self.clone, "show", "--name-only", "--format=", "HEAD").split()
+        self.assertIn("vandaag.js", files)
+        with open(os.path.join(self.clone, "vandaag.js"), encoding="utf-8") as f:
+            self.assertNotIn("lokaal gewijzigd", f.read())
+        self.assertEqual(git(self.remote, "log", "-1", "--format=%s", "main").strip(), f"Day pages {DAG}")
+
+    def test_vandaag_js_with_other_dirty_file_still_blocks(self):
+        self.commit_vandaag()
+        with open(os.path.join(self.clone, "vandaag.js"), "w", encoding="utf-8") as f:
+            f.write("lokaal gewijzigd\n")
+        with open(os.path.join(self.clone, "dagpaginas.py"), "a", encoding="utf-8") as f:
+            f.write("\n# local edit\n")
+        before = self.commits()
+        result = self.publish("--push")
+        self.assertEqual(result.returncode, 1)
+        self.assertEqual(self.commits(), before)
+        self.assertIn("dagpaginas.py", result.stderr)
+        self.assertNotIn("vandaag.js", result.stderr)
+        with open(os.path.join(self.clone, "vandaag.js"), encoding="utf-8") as f:
+            self.assertEqual(f.read(), "lokaal gewijzigd\n")
+
 
 if __name__ == "__main__":
     unittest.main()

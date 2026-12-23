@@ -280,8 +280,14 @@ def main():
         "items": [{"slug": it["slug"], "titel": it["titel"], "soort": it["soort"],
                    "href": f"/{dag}/{it['slug']}/"} for it in items],
     }
-    (uit / "vandaag.js").write_text(
-        "window.TODAY = " + json.dumps(today, ensure_ascii=False, indent=2) + ";\n", encoding="utf-8")
+    # The home page shows the newest day: building an older day again must not put it back on the front page.
+    voor = uit / "vandaag.js"
+    m = re.search(r'"dag":\s*"(\d{4}-\d\d-\d\d)"', voor.read_text(encoding="utf-8")) if voor.is_file() else None
+    if m and m.group(1) > dag:
+        print(f"vandaag.js keeps {m.group(1)} (newer than {dag})")
+    else:
+        voor.write_text(
+            "window.TODAY = " + json.dumps(today, ensure_ascii=False, indent=2) + ";\n", encoding="utf-8")
 
     print(f"Klaar: {len(items)} itempagina's, dagpagina {base / 'index.html'}, vandaag.js")
     print(ensure_css(uit))

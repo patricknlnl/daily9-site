@@ -147,6 +147,14 @@ class DagpaginasTest(unittest.TestCase):
         with open(kopie, "rb") as f:
             self.assertEqual(f.read(), inhoud)
 
+    def test_oudere_dag_verdringt_nieuwere_niet_van_de_voorpagina(self):
+        nieuw = dict(maak_site(), dag="2026-12-14")
+        self.draai(nieuw)
+        self.draai(maak_site())                          # 12 december, ouder
+        self.assertIn('"2026-12-14"', self.lees("vandaag.js"))
+        self.draai(dict(maak_site(), dag="2026-12-15"))
+        self.assertIn('"2026-12-15"', self.lees("vandaag.js"))
+
     def test_vandaag_js_is_geldige_json(self):
         self.draai(maak_site())
         js = self.lees("vandaag.js")

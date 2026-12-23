@@ -16,6 +16,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ALLOWED_DIRTY = "style.css"  # the only tracked file that may have local changes
+GENERATED = "vandaag.js"  # gemaakt door dagpaginas.py; bij --push terug naar HEAD voor de pull
 EXTRA_PATHS = ["vandaag.js", "style.css"]
 
 
@@ -83,9 +84,13 @@ def _publiceer(repo, site, push):
 
     if push:
         dirty = dirty_tracked(repo)
-        if dirty:
+        others = [name for name in dirty if name != GENERATED]
+        if others:
             raise PublishError("er staan niet-gecommitte wijzigingen in gevolgde bestanden: "
-                               + ", ".join(dirty) + ". Commit of zet die eerst opzij.")
+                               + ", ".join(others) + ". Commit of zet die eerst opzij.")
+        if GENERATED in dirty:
+            # vandaag.js maakt dagpaginas.py opnieuw; de oude versie terug naar HEAD, build() maakt de nieuwe
+            run(["git", "checkout", "HEAD", "--", GENERATED], repo, "git checkout vandaag.js")
         run(["git", "pull", "--rebase"], repo, "git pull --rebase")
         run([sys.executable, "-m", "unittest", "test_dagpaginas"], repo,
             "De tests (test_dagpaginas.py)")
