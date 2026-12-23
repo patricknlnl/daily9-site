@@ -1,30 +1,30 @@
 window.TODAY = {
-  "dag": "2026-12-18",
-  "ticker": "Anthropic's Claude Agents Propose Hundreds of Biology Discoveries • Major retailers pull AI chatbot toys after safety tests • Claude adds voice dictation, voice task triggers and live translation • Thinking Machines Launches Real-Time 'Always On' Inkling Interaction Model • Not financial advice.",
+  "dag": "2026-12-23",
+  "ticker": "Figure lets 400 humanoid robots learn from each other • Meta lets people's AI assistants talk to each other • Outside testers find gaps in Anthropic's AI agent guards • Mistral's small AI scores full marks on math olympiad • Not financial advice.",
   "items": [
     {
-      "slug": "anthropic-s-claude-agents-propose-hundreds-of-biology-discov",
-      "titel": "Anthropic's Claude Agents Propose Hundreds of Biology Discoveries",
+      "slug": "figure-lets-400-humanoid-robots-learn-from-each-other",
+      "titel": "Figure lets 400 humanoid robots learn from each other",
       "soort": "hoofd",
-      "href": "/2026-12-18/anthropic-s-claude-agents-propose-hundreds-of-biology-discov/"
+      "href": "/2026-12-23/figure-lets-400-humanoid-robots-learn-from-each-other/"
     },
     {
-      "slug": "major-retailers-pull-ai-chatbot-toys-after-safety-tests",
-      "titel": "Major retailers pull AI chatbot toys after safety tests",
+      "slug": "meta-lets-people-s-ai-assistants-talk-to-each-other",
+      "titel": "Meta lets people's AI assistants talk to each other",
       "soort": "kop",
-      "href": "/2026-12-18/major-retailers-pull-ai-chatbot-toys-after-safety-tests/"
+      "href": "/2026-12-23/meta-lets-people-s-ai-assistants-talk-to-each-other/"
     },
     {
-      "slug": "claude-adds-voice-dictation-voice-task-triggers-and-live-tra",
-      "titel": "Claude adds voice dictation, voice task triggers and live translation",
+      "slug": "outside-testers-find-gaps-in-anthropic-s-ai-agent-guards",
+      "titel": "Outside testers find gaps in Anthropic's AI agent guards",
       "soort": "kop",
-      "href": "/2026-12-18/claude-adds-voice-dictation-voice-task-triggers-and-live-tra/"
+      "href": "/2026-12-23/outside-testers-find-gaps-in-anthropic-s-ai-agent-guards/"
     },
     {
-      "slug": "thinking-machines-launches-real-time-always-on-inkling-inter",
-      "titel": "Thinking Machines Launches Real-Time 'Always On' Inkling Interaction Model",
+      "slug": "mistral-s-small-ai-scores-full-marks-on-math-olympiad",
+      "titel": "Mistral's small AI scores full marks on math olympiad",
       "soort": "kop",
-      "href": "/2026-12-18/thinking-machines-launches-real-time-always-on-inkling-inter/"
+      "href": "/2026-12-23/mistral-s-small-ai-scores-full-marks-on-math-olympiad/"
     }
   ]
 };
