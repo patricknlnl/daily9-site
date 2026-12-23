@@ -3,6 +3,20 @@ window.AUTO = {
  "updated": "2026-12-23",
  "episodes": [
   {
+   "date": "2026-12-23",
+   "time": "2026-12-23T14:00:37+00:00",
+   "kind": "episode",
+   "title": "Figure's robots share what they learn about dishes",
+   "youtube": "KWojktd7gKA"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "2026-12-23T13:48:32+00:00",
+   "kind": "short",
+   "title": "400 humanoid robots wash dishes nonstop and learn from each other's mistakes #Shorts",
+   "youtube": "Ymvr1VviPgI"
+  },
+  {
    "date": "2026-12-22",
    "time": "2026-12-22T19:22:06+00:00",
    "kind": "episode",
@@ -96,6 +110,30 @@ window.AUTO = {
  ],
  "news": [
   {
+   "title": "Figure's robots share what they learn about dishes",
+   "source": "Figure",
+   "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Meta's AI agents can team up",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Testers find gaps in AI guards",
+   "source": "METR",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "date": "2026-12-23"
+  },
+  {
+   "title": "Mistral AI aces math olympiad",
+   "source": "Mistral AI",
+   "url": "https://mistral.ai/news/mistral-discovery/",
+   "date": "2026-12-23"
+  },
+  {
    "title": "Anthropic's New Claude Opus 5.6 Takes the Top Spot",
    "source": "Anthropic via cnbc.com",
    "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
@@ -130,36 +168,12 @@ window.AUTO = {
    "source": "Interesting Engineering",
    "url": "https://interestingengineering.com/ai-robotics/science-breakthrough-ai-mathematics-riemann-hypothesis",
    "date": "2026-12-21"
-  },
-  {
-   "title": "Nadella questions AI cyber defense pricing",
-   "source": "Associated Press",
-   "url": "https://apnews.com/article/44c3bf347f455001c8d15725333e6984",
-   "date": "2026-12-21"
-  },
-  {
-   "title": "OpenAI solves million-dollar math problem",
-   "source": "Scientific American",
-   "url": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/",
-   "date": "2026-12-21"
-  },
-  {
-   "title": "Anthropic Tops $2 Trillion Market Value Before Nasdaq 100 Entry",
-   "source": "The Next Web",
-   "url": "https://thenextweb.com/news/anthropic-2-trillion-market-cap-nasdaq-100-daniela-amodei-richest-self-made-woman",
-   "date": "2026-12-21"
-  },
-  {
-   "title": "AI Identifies Artist Behind Unsigned 1808 Canoe-Trip Sketchbook in 22 Minutes",
-   "source": "Engadget",
-   "url": "https://www.engadget.com/2345312/how-ai-solved-200-year-old-art-mystery/",
-   "date": "2026-12-21"
   }
  ],
  "boards": {
   "eci": {
    "leader": {
-    "s": 177.4,
+    "s": 177.2,
     "d": "2026-12-21",
     "n": "GPT Ada",
     "o": "OpenAI"
@@ -184,7 +198,7 @@ window.AUTO = {
     ],
     [
      "2024-04-09",
-     126.3
+     126.2
     ],
     [
      "2024-05-13",
@@ -200,7 +214,7 @@ window.AUTO = {
     ],
     [
      "2024-12-17",
-     141.1
+     141.0
     ],
     [
      "2025-02-24",
@@ -236,7 +250,7 @@ window.AUTO = {
     ],
     [
      "2026-03-05",
-     160.2
+     160.3
     ],
     [
      "2026-04-23",
@@ -248,11 +262,11 @@ window.AUTO = {
     ],
     [
      "2026-07-24",
-     164.2
+     164.3
     ],
     [
      "2026-09-01",
-     166.2
+     166.3
     ],
     [
      "2026-09-03",
@@ -264,15 +278,15 @@ window.AUTO = {
     ],
     [
      "2026-12-11",
-     174.8
+     174.7
     ],
     [
      "2026-12-21",
-     177.4
+     177.2
     ]
    ],
    "unit": "",
-   "count": 289
+   "count": 292
   },
   "swe": {
    "leader": {
@@ -489,27 +503,27 @@ window.AUTO = {
     {
      "n": "NemoChonk-Nano-95B-A7B-Preview",
      "o": "mistralai",
-     "likes": 2408
+     "likes": 2470
     },
     {
      "n": "Muse-Glimmer-1.5-30B",
      "o": "meta-models",
-     "likes": 1515
+     "likes": 1586
     },
     {
      "n": "DeepSeek-V4.1-Flash-1214",
      "o": "deepseek-ai",
-     "likes": 4721
+     "likes": 4792
     },
     {
      "n": "Qwen4-35B-A3B",
      "o": "Qwen",
-     "likes": 11311
+     "likes": 11387
     },
     {
      "n": "Nemotron-Labs-Cascade-3-30B-A3B",
      "o": "nvidia",
-     "likes": 854
+     "likes": 882
     }
    ],
    "history": [
