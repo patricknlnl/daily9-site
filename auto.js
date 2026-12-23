@@ -1,6 +1,6 @@
 // Written by bijwerken.py every day. Do not edit by hand: changes are overwritten.
 window.AUTO = {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "episodes": [
   {
    "date": "2026-12-22",
@@ -401,7 +401,12 @@ window.AUTO = {
     "n": "GPT-6.3 Astra (Max)",
     "o": "OpenAI"
    },
-   "rising": null,
+   "rising": {
+    "s": 95.4,
+    "d": "2026-12-21",
+    "n": "Claude Opus 5.6 (Max)",
+    "o": "Anthropic"
+   },
    "history": [
     [
      "2024-07-18",
@@ -477,34 +482,34 @@ window.AUTO = {
     ]
    ],
    "unit": "%",
-   "count": 322
+   "count": 332
   },
   "hf": {
    "top": [
     {
      "n": "NemoChonk-Nano-95B-A7B-Preview",
      "o": "mistralai",
-     "likes": 2368
+     "likes": 2408
     },
     {
      "n": "Muse-Glimmer-1.5-30B",
      "o": "meta-models",
-     "likes": 1456
+     "likes": 1515
     },
     {
      "n": "DeepSeek-V4.1-Flash-1214",
      "o": "deepseek-ai",
-     "likes": 4672
+     "likes": 4721
     },
     {
      "n": "Qwen4-35B-A3B",
      "o": "Qwen",
-     "likes": 11264
+     "likes": 11311
     },
     {
      "n": "Nemotron-Labs-Cascade-3-30B-A3B",
      "o": "nvidia",
-     "likes": 824
+     "likes": 854
     }
    ],
    "history": [
@@ -554,6 +559,10 @@ window.AUTO = {
     ],
     [
      "2026-12-22",
+     "mistralai/NemoChonk-Nano-95B-A7B-Preview"
+    ],
+    [
+     "2026-12-23",
      "mistralai/NemoChonk-Nano-95B-A7B-Preview"
     ]
    ]
