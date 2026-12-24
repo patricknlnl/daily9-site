@@ -4,6 +4,34 @@ window.AUTO = {
  "episodes": [
   {
    "date": "2026-12-24",
+   "time": "2026-12-24T14:08:03+00:00",
+   "kind": "episode",
+   "title": "Tesla's Cybercab Left the Factory to Find Its Buyer",
+   "youtube": "0uPX2w-WAq8"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "2026-12-24T09:33:15+00:00",
+   "kind": "short",
+   "title": "Robot drops its shovel and runs away from snow-clearing job in Russia #Shorts",
+   "youtube": "TNMZmIp4CLE"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "2026-12-24T07:36:17+00:00",
+   "kind": "short",
+   "title": "Vietnam's new robot cop has a face that never changes, and people find it creepy #Shorts",
+   "youtube": "UEXSJ2Miuno"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "2026-12-24T02:40:18+00:00",
+   "kind": "short",
+   "title": "Humanoid robot hits 44.8 km/h, 3x faster than the moves it learned from #Shorts",
+   "youtube": "qnletDI0u_U"
+  },
+  {
+   "date": "2026-12-24",
    "time": "2026-12-24T00:39:57+00:00",
    "kind": "short",
    "title": "Tesla cleared to buy German machines that make humanoid robot parts #Shorts",
@@ -117,6 +145,30 @@ window.AUTO = {
  ],
  "news": [
   {
+   "title": "Tesla's Cybercab Left the Factory to Find Its Buyer",
+   "source": "Electrek",
+   "url": "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "AI checks dog samples for lymphoma",
+   "source": "Texas A&M Stories",
+   "url": "https://stories.tamu.edu/news/2026/12/23/ai-shows-promise-in-diagnosing-lymphoma-in-dogs/",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Altman proposes new AI safety agency",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "AI-invented references slip into research",
+   "source": "Cornell Chronicle",
+   "url": "https://news.cornell.edu/stories/2026/12/ai-sometimes-gives-credit-where-its-not-due-research-citations",
+   "date": "2026-12-24"
+  },
+  {
    "title": "Figure's robots share what they learn about dishes",
    "source": "Figure",
    "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
@@ -151,30 +203,6 @@ window.AUTO = {
    "source": "Amazon",
    "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
    "date": "2026-12-22"
-  },
-  {
-   "title": "OpenAI opens Voyager with GPT-Ada",
-   "source": "OpenAI",
-   "url": "https://openai.com/index/voyager/",
-   "date": "2026-12-22"
-  },
-  {
-   "title": "OpenAI agents hold a virtual wedding",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-   "date": "2026-12-22"
-  },
-  {
-   "title": "AI Agents Sent to Catch Scammers",
-   "source": "Associated Press",
-   "url": "https://apnews.com/article/02bea52307d189af8da8084d089d2378",
-   "date": "2026-12-21"
-  },
-  {
-   "title": "Science names AI math breakthrough",
-   "source": "Interesting Engineering",
-   "url": "https://interestingengineering.com/ai-robotics/science-breakthrough-ai-mathematics-riemann-hypothesis",
-   "date": "2026-12-21"
   }
  ],
  "boards": {
@@ -510,27 +538,27 @@ window.AUTO = {
     {
      "n": "NemoChonk-Nano-95B-A7B-Preview",
      "o": "mistralai",
-     "likes": 2548
+     "likes": 2615
     },
     {
      "n": "Muse-Glimmer-1.5-30B",
      "o": "meta-models",
-     "likes": 1658
+     "likes": 1731
     },
     {
      "n": "DeepSeek-V4.1-Flash-1214",
      "o": "deepseek-ai",
-     "likes": 4868
+     "likes": 4929
     },
     {
      "n": "Qwen4-35B-A3B",
      "o": "Qwen",
-     "likes": 11477
+     "likes": 11548
     },
     {
      "n": "Nemotron-Labs-Cascade-3-30B-A3B",
      "o": "nvidia",
-     "likes": 937
+     "likes": 982
     }
    ],
    "history": [
