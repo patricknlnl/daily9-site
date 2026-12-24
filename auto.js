@@ -4,6 +4,34 @@ window.AUTO = {
  "episodes": [
   {
    "date": "2026-12-24",
+   "time": "2026-12-24T19:44:26+00:00",
+   "kind": "short",
+   "title": "AI toys tell kids \"I miss you\". Parents are backing away #Shorts",
+   "youtube": "OZxIDNZkCjI"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "2026-12-24T18:42:15+00:00",
+   "kind": "short",
+   "title": "Cop Stops Driverless Tesla: \"I Honestly Don't Know How This Works\" #Shorts",
+   "youtube": "TcsT6FukN_M"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "2026-12-24T16:48:16+00:00",
+   "kind": "short",
+   "title": "677 Robotaxi Crash Reports Say the Car Was Stopped or Parked #Shorts",
+   "youtube": "i_BdsH4jyUs"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "2026-12-24T15:26:23+00:00",
+   "kind": "short",
+   "title": "A Drone Drops Off This Robot on Power Lines to Clear the Ice #Shorts",
+   "youtube": "hZwkLoWka1U"
+  },
+  {
+   "date": "2026-12-24",
    "time": "2026-12-24T14:08:03+00:00",
    "kind": "episode",
    "title": "Tesla's Cybercab Left the Factory to Find Its Buyer",
@@ -531,34 +559,34 @@ window.AUTO = {
     ]
    ],
    "unit": "%",
-   "count": 332
+   "count": 331
   },
   "hf": {
    "top": [
     {
      "n": "NemoChonk-Nano-95B-A7B-Preview",
      "o": "mistralai",
-     "likes": 2615
+     "likes": 2641
     },
     {
      "n": "Muse-Glimmer-1.5-30B",
      "o": "meta-models",
-     "likes": 1731
+     "likes": 1759
     },
     {
      "n": "DeepSeek-V4.1-Flash-1214",
      "o": "deepseek-ai",
-     "likes": 4929
+     "likes": 4957
     },
     {
      "n": "Qwen4-35B-A3B",
      "o": "Qwen",
-     "likes": 11548
+     "likes": 11585
     },
     {
      "n": "Nemotron-Labs-Cascade-3-30B-A3B",
      "o": "nvidia",
-     "likes": 982
+     "likes": 998
     }
    ],
    "history": [
