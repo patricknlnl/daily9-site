@@ -1,7 +1,14 @@
 // Written by bijwerken.py every day. Do not edit by hand: changes are overwritten.
 window.AUTO = {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "episodes": [
+  {
+   "date": "2026-12-24",
+   "time": "2026-12-24T00:39:57+00:00",
+   "kind": "short",
+   "title": "Tesla cleared to buy German machines that make humanoid robot parts #Shorts",
+   "youtube": "SRHjwdkFrd0"
+  },
   {
    "date": "2026-12-23",
    "time": "2026-12-23T14:00:37+00:00",
@@ -503,27 +510,27 @@ window.AUTO = {
     {
      "n": "NemoChonk-Nano-95B-A7B-Preview",
      "o": "mistralai",
-     "likes": 2519
+     "likes": 2548
     },
     {
      "n": "Muse-Glimmer-1.5-30B",
      "o": "meta-models",
-     "likes": 1623
+     "likes": 1658
     },
     {
      "n": "DeepSeek-V4.1-Flash-1214",
      "o": "deepseek-ai",
-     "likes": 4829
+     "likes": 4868
     },
     {
      "n": "Qwen4-35B-A3B",
      "o": "Qwen",
-     "likes": 11434
+     "likes": 11477
     },
     {
      "n": "Nemotron-Labs-Cascade-3-30B-A3B",
      "o": "nvidia",
-     "likes": 901
+     "likes": 937
     }
    ],
    "history": [
@@ -577,6 +584,10 @@ window.AUTO = {
     ],
     [
      "2026-12-23",
+     "mistralai/NemoChonk-Nano-95B-A7B-Preview"
+    ],
+    [
+     "2026-12-24",
      "mistralai/NemoChonk-Nano-95B-A7B-Preview"
     ]
    ]
