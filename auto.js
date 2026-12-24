@@ -4,6 +4,13 @@ window.AUTO = {
  "episodes": [
   {
    "date": "2026-12-24",
+   "time": "2026-12-24T20:37:49+00:00",
+   "kind": "short",
+   "title": "This Bridge Hears a Splash and AI Sends a Rescue Drone in Seoul #Shorts",
+   "youtube": "GiKkB3Rwreg"
+  },
+  {
+   "date": "2026-12-24",
    "time": "2026-12-24T19:44:26+00:00",
    "kind": "short",
    "title": "AI toys tell kids \"I miss you\". Parents are backing away #Shorts",
@@ -566,27 +573,27 @@ window.AUTO = {
     {
      "n": "NemoChonk-Nano-95B-A7B-Preview",
      "o": "mistralai",
-     "likes": 2641
+     "likes": 2649
     },
     {
      "n": "Muse-Glimmer-1.5-30B",
      "o": "meta-models",
-     "likes": 1759
+     "likes": 1766
     },
     {
      "n": "DeepSeek-V4.1-Flash-1214",
      "o": "deepseek-ai",
-     "likes": 4957
+     "likes": 4964
     },
     {
      "n": "Qwen4-35B-A3B",
      "o": "Qwen",
-     "likes": 11585
+     "likes": 11589
     },
     {
      "n": "Nemotron-Labs-Cascade-3-30B-A3B",
      "o": "nvidia",
-     "likes": 998
+     "likes": 1004
     }
    ],
    "history": [
