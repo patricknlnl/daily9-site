@@ -1,30 +1,30 @@
 window.TODAY = {
-  "dag": "2026-12-24",
-  "ticker": "Tesla delivers first car without steering wheel to buyer • AI checks dog samples for signs of lymphoma • OpenAI-topman Altman wil nieuwe toezichthouder voor krachtigste AI • AI-invented references are slipping into scientific papers • Not financial advice.",
+  "dag": "2026-12-25",
+  "ticker": "AI-chatbots laten veilig medisch advies los na tegenspraak • Dutch court bans sales of Meta's smart glasses • AI companion robots spark friendships among Korean seniors • AI hunting Planet Nine flags a possible new dwarf planet • Not financial advice.",
   "items": [
     {
-      "slug": "tesla-delivers-first-car-without-steering-wheel-to-buyer",
-      "titel": "Tesla delivers first car without steering wheel to buyer",
+      "slug": "ai-chatbots-laten-veilig-medisch-advies-los-na-tegenspraak",
+      "titel": "AI-chatbots laten veilig medisch advies los na tegenspraak",
       "soort": "hoofd",
-      "href": "/2026-12-24/tesla-delivers-first-car-without-steering-wheel-to-buyer/"
+      "href": "/2026-12-25/ai-chatbots-laten-veilig-medisch-advies-los-na-tegenspraak/"
     },
     {
-      "slug": "ai-checks-dog-samples-for-signs-of-lymphoma",
-      "titel": "AI checks dog samples for signs of lymphoma",
+      "slug": "dutch-court-bans-sales-of-meta-s-smart-glasses",
+      "titel": "Dutch court bans sales of Meta's smart glasses",
       "soort": "kop",
-      "href": "/2026-12-24/ai-checks-dog-samples-for-signs-of-lymphoma/"
+      "href": "/2026-12-25/dutch-court-bans-sales-of-meta-s-smart-glasses/"
     },
     {
-      "slug": "openai-topman-altman-wil-nieuwe-toezichthouder-voor-krachtig",
-      "titel": "OpenAI-topman Altman wil nieuwe toezichthouder voor krachtigste AI",
+      "slug": "ai-companion-robots-spark-friendships-among-korean-seniors",
+      "titel": "AI companion robots spark friendships among Korean seniors",
       "soort": "kop",
-      "href": "/2026-12-24/openai-topman-altman-wil-nieuwe-toezichthouder-voor-krachtig/"
+      "href": "/2026-12-25/ai-companion-robots-spark-friendships-among-korean-seniors/"
     },
     {
-      "slug": "ai-invented-references-are-slipping-into-scientific-papers",
-      "titel": "AI-invented references are slipping into scientific papers",
+      "slug": "ai-hunting-planet-nine-flags-a-possible-new-dwarf-planet",
+      "titel": "AI hunting Planet Nine flags a possible new dwarf planet",
       "soort": "kop",
-      "href": "/2026-12-24/ai-invented-references-are-slipping-into-scientific-papers/"
+      "href": "/2026-12-25/ai-hunting-planet-nine-flags-a-possible-new-dwarf-planet/"
     }
   ]
 };
