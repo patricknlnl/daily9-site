@@ -650,27 +650,27 @@ window.AUTO = {
     {
      "n": "Muse-Glimmer-1.5-30B",
      "o": "meta-models",
-     "likes": 1905
+     "likes": 1909
     },
     {
      "n": "NemoChonk-Nano-95B-A7B-Preview",
      "o": "mistralai",
-     "likes": 2761
+     "likes": 2763
     },
     {
      "n": "Nemotron-Labs-Cascade-3-30B-A3B",
      "o": "nvidia",
-     "likes": 1085
+     "likes": 1086
     },
     {
      "n": "DeepSeek-V4.1-Flash-1214",
      "o": "deepseek-ai",
-     "likes": 5093
+     "likes": 5094
     },
     {
      "n": "GLM-5.4",
      "o": "zai-org",
-     "likes": 842
+     "likes": 847
     }
    ],
    "history": [
