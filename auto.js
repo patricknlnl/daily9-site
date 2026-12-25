@@ -3,6 +3,83 @@ window.AUTO = {
  "updated": "2026-12-25",
  "episodes": [
   {
+   "date": "2026-12-25",
+   "time": "2026-12-25T19:24:47+00:00",
+   "kind": "short",
+   "title": "This robot starts 16-hour days in German factories next month #Shorts",
+   "youtube": "fjSoLs2LYe4"
+  },
+  {
+   "date": "2026-12-25",
+   "time": "2026-12-25T17:34:25+00:00",
+   "kind": "short",
+   "title": "King Charles doesn't use a mobile phone. His Christmas speech warned about AI #Shorts",
+   "youtube": "BK-x1KJ7oe0"
+  },
+  {
+   "date": "2026-12-25",
+   "time": "2026-12-25T15:15:11+00:00",
+   "kind": "short",
+   "title": "His Tesla Cybercab went to charge without him, then parked by the coffee shop #Shorts",
+   "youtube": "M3UFGeg8RAk"
+  },
+  {
+   "date": "2026-12-25",
+   "time": "2026-12-25T14:51:59+00:00",
+   "kind": "other",
+   "title": "Would a Chatbot Let You Skip Your Medicine?",
+   "youtube": "6HQQONJ_Xkg"
+  },
+  {
+   "date": "2026-12-25",
+   "time": "2026-12-25T13:04:05+00:00",
+   "kind": "short",
+   "title": "DoorDash robots roam Phoenix at night: \"loot boxes full of food\" #Shorts",
+   "youtube": "_BsPQ_vx_CU"
+  },
+  {
+   "date": "2026-12-25",
+   "time": "2026-12-25T11:41:18+00:00",
+   "kind": "short",
+   "title": "Texas bill would ban AI from getting married or owning property #Shorts",
+   "youtube": "XSVWk0xf7_o"
+  },
+  {
+   "date": "2026-12-25",
+   "time": "2026-12-25T11:27:43+00:00",
+   "kind": "short",
+   "title": "Tesla's Cybercab: under 3 cents of electricity per mile, 176 MPGe EPA rating #Shorts",
+   "youtube": "JjsAm-h3dTo"
+  },
+  {
+   "date": "2026-12-25",
+   "time": "2026-12-25T07:33:14+00:00",
+   "kind": "short",
+   "title": "China's 50,000 Humanoid Robots: Most Won't Work in a Factory #Shorts",
+   "youtube": "N170NWTMjpI"
+  },
+  {
+   "date": "2026-12-25",
+   "time": "2026-12-25T04:14:05+00:00",
+   "kind": "short",
+   "title": "2,000 Drones Became Santa Unzipping His Bag Over Hong Kong #Shorts",
+   "youtube": "1neI8DKBX1E"
+  },
+  {
+   "date": "2026-12-25",
+   "time": "2026-12-25T01:15:01+00:00",
+   "kind": "short",
+   "title": "This Bridge Hears a Splash and AI Sends a Rescue Drone in Seoul #Shorts",
+   "youtube": "67lTbHc9mBA"
+  },
+  {
+   "date": "2026-12-25",
+   "time": "2026-12-25T00:24:14+00:00",
+   "kind": "short",
+   "title": "Airbnb Cleaning Robot Proppy Hits a Vase in a Norwegian Startup's Home Test #Shorts",
+   "youtube": "pZ6kjNkYi2s"
+  },
+  {
    "date": "2026-12-24",
    "time": "2026-12-24T20:37:49+00:00",
    "kind": "short",
@@ -571,29 +648,29 @@ window.AUTO = {
   "hf": {
    "top": [
     {
-     "n": "NemoChonk-Nano-95B-A7B-Preview",
-     "o": "mistralai",
-     "likes": 2696
-    },
-    {
      "n": "Muse-Glimmer-1.5-30B",
      "o": "meta-models",
-     "likes": 1801
+     "likes": 1905
     },
     {
-     "n": "DeepSeek-V4.1-Flash-1214",
-     "o": "deepseek-ai",
-     "likes": 5019
-    },
-    {
-     "n": "Qwen4-35B-A3B",
-     "o": "Qwen",
-     "likes": 11626
+     "n": "NemoChonk-Nano-95B-A7B-Preview",
+     "o": "mistralai",
+     "likes": 2761
     },
     {
      "n": "Nemotron-Labs-Cascade-3-30B-A3B",
      "o": "nvidia",
-     "likes": 1034
+     "likes": 1085
+    },
+    {
+     "n": "DeepSeek-V4.1-Flash-1214",
+     "o": "deepseek-ai",
+     "likes": 5093
+    },
+    {
+     "n": "GLM-5.4",
+     "o": "zai-org",
+     "likes": 842
     }
    ],
    "history": [
@@ -655,7 +732,7 @@ window.AUTO = {
     ],
     [
      "2026-12-25",
-     "mistralai/NemoChonk-Nano-95B-A7B-Preview"
+     "meta-models/Muse-Glimmer-1.5-30B"
     ]
    ]
   }
