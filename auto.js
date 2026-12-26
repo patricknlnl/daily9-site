@@ -4,6 +4,13 @@ window.AUTO = {
  "episodes": [
   {
    "date": "2026-12-26",
+   "time": "2026-12-26T19:00:00+00:00",
+   "kind": "short",
+   "title": "This robot rides a rolling ball, and jumps through a ring of fire #Shorts",
+   "youtube": "gFKpfk1JiEI"
+  },
+  {
+   "date": "2026-12-26",
    "time": "2026-12-26T16:01:29+00:00",
    "kind": "episode",
    "title": "Could This Ruling Change AI Training in All of Europe?",
@@ -631,27 +638,27 @@ window.AUTO = {
     {
      "n": "Muse-Glimmer-1.5-30B",
      "o": "meta-models",
-     "likes": 1996
+     "likes": 1999
     },
     {
      "n": "NemoChonk-Nano-95B-A7B-Preview",
      "o": "mistralai",
-     "likes": 2816
+     "likes": 2821
     },
     {
      "n": "GLM-5.4",
      "o": "zai-org",
-     "likes": 917
+     "likes": 919
     },
     {
      "n": "DeepSeek-V4.1-Flash-1214",
      "o": "deepseek-ai",
-     "likes": 5170
+     "likes": 5171
     },
     {
      "n": "Qwen4-35B-A3B",
      "o": "Qwen",
-     "likes": 11790
+     "likes": 11792
     }
    ],
    "history": [
