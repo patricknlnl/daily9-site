@@ -3,6 +3,34 @@ window.AUTO = {
  "updated": "2026-12-26",
  "episodes": [
   {
+   "date": "2026-12-26",
+   "time": "2026-12-26T16:01:29+00:00",
+   "kind": "episode",
+   "title": "Could This Ruling Change AI Training in All of Europe?",
+   "youtube": "svGm6C7TH6s"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "2026-12-26T14:00:17+00:00",
+   "kind": "other",
+   "title": "BBVA: Keep Your Bank Password Away From AI Helpers",
+   "youtube": "q69zOyCzdUE"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "2026-12-26T13:49:47+00:00",
+   "kind": "short",
+   "title": "This robot folds itself into its box, then says \"Please shut me down\" #Shorts",
+   "youtube": "DpDbOYTnBBU"
+  },
+  {
+   "date": "2026-12-26",
+   "time": "2026-12-26T02:45:14+00:00",
+   "kind": "short",
+   "title": "Pope Leo's Christmas Day wake-up call: AI and what it means to be human #Shorts",
+   "youtube": "0sHALeGDd5o"
+  },
+  {
    "date": "2026-12-25",
    "time": "2026-12-25T21:00:14+00:00",
    "kind": "short",
@@ -264,64 +292,10 @@ window.AUTO = {
  ],
  "news": [
   {
-   "title": "Tesla's Cybercab Left the Factory to Find Its Buyer",
-   "source": "Electrek",
-   "url": "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/",
-   "date": "2026-12-24"
-  },
-  {
-   "title": "AI checks dog samples for lymphoma",
-   "source": "Texas A&M Stories",
-   "url": "https://stories.tamu.edu/news/2026/12/23/ai-shows-promise-in-diagnosing-lymphoma-in-dogs/",
-   "date": "2026-12-24"
-  },
-  {
-   "title": "Altman proposes new AI safety agency",
+   "title": "Could This Ruling Change AI Training in All of Europe?",
    "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-   "date": "2026-12-24"
-  },
-  {
-   "title": "AI-invented references slip into research",
-   "source": "Cornell Chronicle",
-   "url": "https://news.cornell.edu/stories/2026/12/ai-sometimes-gives-credit-where-its-not-due-research-citations",
-   "date": "2026-12-24"
-  },
-  {
-   "title": "Figure's robots share what they learn about dishes",
-   "source": "Figure",
-   "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
-   "date": "2026-12-23"
-  },
-  {
-   "title": "Meta's AI agents can team up",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-   "date": "2026-12-23"
-  },
-  {
-   "title": "Testers find gaps in AI guards",
-   "source": "METR",
-   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-   "date": "2026-12-23"
-  },
-  {
-   "title": "Mistral AI aces math olympiad",
-   "source": "Mistral AI",
-   "url": "https://mistral.ai/news/mistral-discovery/",
-   "date": "2026-12-23"
-  },
-  {
-   "title": "Anthropic's New Claude Opus 5.6 Takes the Top Spot",
-   "source": "Anthropic via cnbc.com",
-   "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
-   "date": "2026-12-22"
-  },
-  {
-   "title": "Amazon brings shopping to Instinct",
-   "source": "Amazon",
-   "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
-   "date": "2026-12-22"
+   "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+   "date": "2026-12-26"
   }
  ],
  "boards": {
@@ -657,27 +631,27 @@ window.AUTO = {
     {
      "n": "Muse-Glimmer-1.5-30B",
      "o": "meta-models",
-     "likes": 1929
+     "likes": 1996
     },
     {
      "n": "NemoChonk-Nano-95B-A7B-Preview",
      "o": "mistralai",
-     "likes": 2781
-    },
-    {
-     "n": "Nemotron-Labs-Cascade-3-30B-A3B",
-     "o": "nvidia",
-     "likes": 1092
+     "likes": 2816
     },
     {
      "n": "GLM-5.4",
      "o": "zai-org",
-     "likes": 860
+     "likes": 917
     },
     {
      "n": "DeepSeek-V4.1-Flash-1214",
      "o": "deepseek-ai",
-     "likes": 5106
+     "likes": 5170
+    },
+    {
+     "n": "Qwen4-35B-A3B",
+     "o": "Qwen",
+     "likes": 11790
     }
    ],
    "history": [
