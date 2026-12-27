@@ -4,6 +4,13 @@ window.AUTO = {
  "episodes": [
   {
    "date": "2026-12-27",
+   "time": "2026-12-27T19:30:37+00:00",
+   "kind": "short",
+   "title": "Police Drone Tracks Suspected Impaired Driver After 911 Call #Shorts",
+   "youtube": "tqjtRyaKbVU"
+  },
+  {
+   "date": "2026-12-27",
    "time": "2026-12-27T17:47:58+00:00",
    "kind": "short",
    "title": "Police Drone Tracks Suspected Impaired Driver After 911 Call #Shorts",
@@ -687,27 +694,27 @@ window.AUTO = {
     {
      "n": "GLM-5.4",
      "o": "zai-org",
-     "likes": 1024
+     "likes": 1027
     },
     {
      "n": "Muse-Glimmer-1.5-30B",
      "o": "meta-models",
-     "likes": 2132
+     "likes": 2135
     },
     {
      "n": "NemoChonk-Nano-95B-A7B-Preview",
      "o": "mistralai",
-     "likes": 2915
+     "likes": 2920
     },
     {
      "n": "Qwen4-35B-A3B",
      "o": "Qwen",
-     "likes": 11928
+     "likes": 11934
     },
     {
      "n": "DeepSeek-V4.1-Flash-1214",
      "o": "deepseek-ai",
-     "likes": 5284
+     "likes": 5287
     }
    ],
    "history": [
