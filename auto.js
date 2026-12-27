@@ -3,6 +3,55 @@ window.AUTO = {
  "updated": "2026-12-27",
  "episodes": [
   {
+   "date": "2026-12-27",
+   "time": "2026-12-27T17:47:58+00:00",
+   "kind": "short",
+   "title": "Police Drone Tracks Suspected Impaired Driver After 911 Call #Shorts",
+   "youtube": "wDORi_eAMik"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "2026-12-27T15:29:29+00:00",
+   "kind": "short",
+   "title": "Kawasaki builds this humanoid. Its CEO: 'almost meaningless' for mass production #Shorts",
+   "youtube": "Q1WYJH3bjCg"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "2026-12-27T14:37:40+00:00",
+   "kind": "short",
+   "title": "Prague's Pink Delivery Robots Got Fewer Than 2 Orders a Day #Shorts",
+   "youtube": "b8NYnS77WgY"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "2026-12-27T14:00:06+00:00",
+   "kind": "other",
+   "title": "Samsung's New Robot Hands Borrow From Folding Phones",
+   "youtube": "n8rrPbl-LlU"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "2026-12-27T07:55:44+00:00",
+   "kind": "short",
+   "title": "Robots Help Build Robots: UBTECH Just Passed 5,000 Humanoids #Shorts",
+   "youtube": "flQVfaaA3IU"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "2026-12-27T04:29:16+00:00",
+   "kind": "short",
+   "title": "This 110-Pound Robot Dog Is Joining a Robot Puppet Circus #Shorts",
+   "youtube": "_jns4JO0Bb4"
+  },
+  {
+   "date": "2026-12-27",
+   "time": "2026-12-27T03:03:20+00:00",
+   "kind": "short",
+   "title": "These humanoid robots have to dance before they leave the factory #Shorts",
+   "youtube": "SvKtCEfe3-s"
+  },
+  {
    "date": "2026-12-26",
    "time": "2026-12-26T19:00:00+00:00",
    "kind": "short",
@@ -636,29 +685,29 @@ window.AUTO = {
   "hf": {
    "top": [
     {
-     "n": "Muse-Glimmer-1.5-30B",
-     "o": "meta-models",
-     "likes": 2038
-    },
-    {
      "n": "GLM-5.4",
      "o": "zai-org",
-     "likes": 958
+     "likes": 1024
+    },
+    {
+     "n": "Muse-Glimmer-1.5-30B",
+     "o": "meta-models",
+     "likes": 2132
     },
     {
      "n": "NemoChonk-Nano-95B-A7B-Preview",
      "o": "mistralai",
-     "likes": 2856
+     "likes": 2915
     },
     {
      "n": "Qwen4-35B-A3B",
      "o": "Qwen",
-     "likes": 11845
+     "likes": 11928
     },
     {
      "n": "DeepSeek-V4.1-Flash-1214",
      "o": "deepseek-ai",
-     "likes": 5217
+     "likes": 5284
     }
    ],
    "history": [
@@ -728,7 +777,7 @@ window.AUTO = {
     ],
     [
      "2026-12-27",
-     "meta-models/Muse-Glimmer-1.5-30B"
+     "zai-org/GLM-5.4"
     ]
    ]
   }
