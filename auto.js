@@ -3,6 +3,69 @@ window.AUTO = {
  "updated": "2026-12-28",
  "episodes": [
   {
+   "date": "2026-12-28",
+   "time": "2026-12-28T23:46:51+00:00",
+   "kind": "short",
+   "title": "A Humanoid Robot Will Be Steered by Thought at CES #Shorts",
+   "youtube": "MTZq64lXVyQ"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "2026-12-28T23:12:39+00:00",
+   "kind": "short",
+   "title": "A Reporter Hired a Robot to Clean House. It Got Messier #Shorts",
+   "youtube": "45Pd-eIS5Wk"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "2026-12-28T22:51:40+00:00",
+   "kind": "short",
+   "title": "Driverless Waymo Gets Stuck on Trolley Tracks, Backs Out Through the Gate #Shorts",
+   "youtube": "t8rXuBvpu9o"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "2026-12-28T22:01:11+00:00",
+   "kind": "short",
+   "title": "Empty Tesla Cybercab Hit a Barrier: What the Police Report Says #Shorts",
+   "youtube": "egjagjO6MSA"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "2026-12-28T20:53:55+00:00",
+   "kind": "short",
+   "title": "This AI Video Model Is Free, but It Needs 8 Giant Chips #Shorts #Shorts",
+   "youtube": "7X_LqkcwDA4"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "2026-12-28T19:42:35+00:00",
+   "kind": "short",
+   "title": "Seoul's self-driving taxis in Gangnam are free until June #Shorts",
+   "youtube": "AKTfLEXdVeY"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "2026-12-28T17:53:29+00:00",
+   "kind": "short",
+   "title": "Tap any spot and this Tesla parks there, even one behind the car #Shorts",
+   "youtube": "GrqdF0kNM1c"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "2026-12-28T16:18:54+00:00",
+   "kind": "other",
+   "title": "How a Big AI Teaches a Small One to Drive",
+   "youtube": "Lm0Gb1UQSrQ"
+  },
+  {
+   "date": "2026-12-28",
+   "time": "2026-12-28T15:27:05+00:00",
+   "kind": "other",
+   "title": "BYD Gives 3 Million Cars Free City Driving Help",
+   "youtube": "dXqOJP5g3XQ"
+  },
+  {
    "date": "2026-12-27",
    "time": "2026-12-27T19:30:37+00:00",
    "kind": "short",
@@ -364,7 +427,7 @@ window.AUTO = {
  "boards": {
   "eci": {
    "leader": {
-    "s": 177.2,
+    "s": 177.3,
     "d": "2026-12-21",
     "n": "GPT Ada",
     "o": "OpenAI"
@@ -377,19 +440,19 @@ window.AUTO = {
     ],
     [
      "2023-03-14",
-     122.8
+     122.7
     ],
     [
      "2024-01-25",
-     125.0
+     124.3
     ],
     [
      "2024-02-29",
-     125.9
+     126.0
     ],
     [
      "2024-04-09",
-     126.2
+     126.4
     ],
     [
      "2024-05-13",
@@ -409,11 +472,11 @@ window.AUTO = {
     ],
     [
      "2025-02-24",
-     141.3
+     141.2
     ],
     [
      "2025-03-31",
-     144.3
+     144.2
     ],
     [
      "2025-04-16",
@@ -441,7 +504,7 @@ window.AUTO = {
     ],
     [
      "2026-03-05",
-     160.3
+     160.9
     ],
     [
      "2026-04-23",
@@ -453,11 +516,11 @@ window.AUTO = {
     ],
     [
      "2026-07-24",
-     164.3
+     164.2
     ],
     [
      "2026-09-01",
-     166.3
+     166.2
     ],
     [
      "2026-09-03",
@@ -469,15 +532,15 @@ window.AUTO = {
     ],
     [
      "2026-12-11",
-     174.7
+     174.8
     ],
     [
      "2026-12-21",
-     177.2
+     177.3
     ]
    ],
    "unit": "",
-   "count": 292
+   "count": 291
   },
   "swe": {
    "leader": {
@@ -687,34 +750,34 @@ window.AUTO = {
     ]
    ],
    "unit": "%",
-   "count": 331
+   "count": 335
   },
   "hf": {
    "top": [
     {
      "n": "GLM-5.4",
      "o": "zai-org",
-     "likes": 1074
+     "likes": 1197
+    },
+    {
+     "n": "TinyASR",
+     "o": "TelegramMessenger",
+     "likes": 1100
     },
     {
      "n": "Muse-Glimmer-1.5-30B",
      "o": "meta-models",
-     "likes": 2191
-    },
-    {
-     "n": "NemoChonk-Nano-95B-A7B-Preview",
-     "o": "mistralai",
-     "likes": 2972
+     "likes": 2283
     },
     {
      "n": "Qwen4-35B-A3B",
      "o": "Qwen",
-     "likes": 11984
+     "likes": 12137
     },
     {
-     "n": "DeepSeek-V4.1-Flash-1214",
-     "o": "deepseek-ai",
-     "likes": 5329
+     "n": "NemoChonk-Nano-95B-A7B-Preview",
+     "o": "mistralai",
+     "likes": 3066
     }
    ],
    "history": [
