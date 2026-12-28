@@ -1,6 +1,6 @@
 // Written by bijwerken.py every day. Do not edit by hand: changes are overwritten.
 window.AUTO = {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "episodes": [
   {
    "date": "2026-12-27",
@@ -694,27 +694,27 @@ window.AUTO = {
     {
      "n": "GLM-5.4",
      "o": "zai-org",
-     "likes": 1027
+     "likes": 1074
     },
     {
      "n": "Muse-Glimmer-1.5-30B",
      "o": "meta-models",
-     "likes": 2135
+     "likes": 2191
     },
     {
      "n": "NemoChonk-Nano-95B-A7B-Preview",
      "o": "mistralai",
-     "likes": 2920
+     "likes": 2972
     },
     {
      "n": "Qwen4-35B-A3B",
      "o": "Qwen",
-     "likes": 11934
+     "likes": 11984
     },
     {
      "n": "DeepSeek-V4.1-Flash-1214",
      "o": "deepseek-ai",
-     "likes": 5287
+     "likes": 5329
     }
    ],
    "history": [
@@ -784,6 +784,10 @@ window.AUTO = {
     ],
     [
      "2026-12-27",
+     "zai-org/GLM-5.4"
+    ],
+    [
+     "2026-12-28",
      "zai-org/GLM-5.4"
     ]
    ]
