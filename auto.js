@@ -4,6 +4,20 @@ window.AUTO = {
  "episodes": [
   {
    "date": "2026-12-29",
+   "time": "2026-12-29T20:13:47+00:00",
+   "kind": "short",
+   "title": "This Tesla waited nine minutes for a light that was waiting for the Tesla #Shorts",
+   "youtube": "89lkX3BYlS0"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "2026-12-29T17:59:43+00:00",
+   "kind": "short",
+   "title": "This robot hand learned finger moves in 2 hours, but it isn't real #Shorts",
+   "youtube": "3YbJ6uR3imU"
+  },
+  {
+   "date": "2026-12-29",
    "time": "2026-12-29T14:00:28+00:00",
    "kind": "episode",
    "title": "Amazon's Health AI Believed a Planted Note",
@@ -490,7 +504,7 @@ window.AUTO = {
  "boards": {
   "eci": {
    "leader": {
-    "s": 177.3,
+    "s": 177.7,
     "d": "2026-12-21",
     "n": "GPT Ada",
     "o": "OpenAI"
@@ -499,11 +513,11 @@ window.AUTO = {
    "history": [
     [
      "2023-02-24",
-     100.7
+     100.5
     ],
     [
      "2023-03-14",
-     122.7
+     122.6
     ],
     [
      "2024-01-25",
@@ -511,7 +525,7 @@ window.AUTO = {
     ],
     [
      "2024-02-29",
-     126.0
+     125.9
     ],
     [
      "2024-04-09",
@@ -535,11 +549,11 @@ window.AUTO = {
     ],
     [
      "2025-02-24",
-     141.2
+     141.3
     ],
     [
      "2025-03-31",
-     144.2
+     144.3
     ],
     [
      "2025-04-16",
@@ -567,43 +581,43 @@ window.AUTO = {
     ],
     [
      "2026-03-05",
-     160.9
+     161.0
     ],
     [
      "2026-04-23",
-     163.0
+     163.1
     ],
     [
      "2026-06-09",
-     163.6
+     163.8
     ],
     [
      "2026-07-24",
-     164.2
+     164.5
     ],
     [
      "2026-09-01",
-     166.2
+     166.6
     ],
     [
      "2026-09-03",
-     169.4
+     169.7
     ],
     [
      "2026-11-09",
-     172.1
+     172.6
     ],
     [
      "2026-12-11",
-     174.8
+     174.5
     ],
     [
      "2026-12-21",
-     177.3
+     177.7
     ]
    ],
    "unit": "",
-   "count": 291
+   "count": 292
   },
   "swe": {
    "leader": {
@@ -820,27 +834,27 @@ window.AUTO = {
     {
      "n": "TinyASR",
      "o": "TelegramMessenger",
-     "likes": 1440
+     "likes": 1812
     },
     {
      "n": "GLM-5.4",
      "o": "zai-org",
-     "likes": 1274
-    },
-    {
-     "n": "Muse-Glimmer-1.5-30B",
-     "o": "meta-models",
-     "likes": 2343
+     "likes": 1302
     },
     {
      "n": "Neutrino-2",
      "o": "FermionResearch",
-     "likes": 773
+     "likes": 991
+    },
+    {
+     "n": "Muse-Glimmer-1.5-30B",
+     "o": "meta-models",
+     "likes": 2375
     },
     {
      "n": "Qwen4-35B-A3B",
      "o": "Qwen",
-     "likes": 12238
+     "likes": 12271
     }
    ],
    "history": [
