@@ -3,6 +3,69 @@ window.AUTO = {
  "updated": "2026-12-29",
  "episodes": [
   {
+   "date": "2026-12-29",
+   "time": "2026-12-29T14:00:28+00:00",
+   "kind": "episode",
+   "title": "Amazon's Health AI Believed a Planted Note",
+   "youtube": "9x-Cc4vZWIc"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "2026-12-29T10:35:25+00:00",
+   "kind": "short",
+   "title": "Robotic Arms Make the Tea at This Shop in Shenzhen #Shorts",
+   "youtube": "qBe3zDkRBzA"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "2026-12-29T08:51:17+00:00",
+   "kind": "short",
+   "title": "This waiter wears 5 cameras. A guest says he's training a robot #Shorts",
+   "youtube": "7n6yi3IQYoU"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "2026-12-29T05:24:26+00:00",
+   "kind": "short",
+   "title": "Nobody Filmed This Tiny Planet: Claude Built It in Python #Shorts",
+   "youtube": "fd6eCV9r-VE"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "2026-12-29T04:18:10+00:00",
+   "kind": "short",
+   "title": "A Home Robot Ran Across a Salt Flat for 5 Minutes Without Falling #Shorts",
+   "youtube": "Fl5LDm2Bw20"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "2026-12-29T03:12:00+00:00",
+   "kind": "short",
+   "title": "This AI Idol Is a Robot: Agibot Is About to Unveil Nora #Shorts",
+   "youtube": "fp39vriND3Q"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "2026-12-29T02:56:20+00:00",
+   "kind": "short",
+   "title": "A Fallen Tree Left a Driverless Waymo Stuck With 3 People Inside #Shorts",
+   "youtube": "UscsFs1uAD4"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "2026-12-29T01:13:36+00:00",
+   "kind": "short",
+   "title": "Pennsylvania Approves Waymo Cars With No Driver, but You Can't Ride Yet #Shorts",
+   "youtube": "iX_mSRNQB1U"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "2026-12-29T01:12:35+00:00",
+   "kind": "short",
+   "title": "Police Find a Robbery Suspect on Top of a Waymo in Downtown LA #Shorts",
+   "youtube": "Ga52HgZIick"
+  },
+  {
    "date": "2026-12-28",
    "time": "2026-12-28T23:46:51+00:00",
    "kind": "short",
@@ -418,10 +481,10 @@ window.AUTO = {
  ],
  "news": [
   {
-   "title": "Could This Ruling Change AI Training in All of Europe?",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
-   "date": "2026-12-26"
+   "title": "Amazon's Health AI Believed a Planted Note",
+   "source": "Rein Security",
+   "url": "https://reinsec.io/blog/amazon-health-ai-agent-research/",
+   "date": "2026-12-29"
   }
  ],
  "boards": {
@@ -755,29 +818,29 @@ window.AUTO = {
   "hf": {
    "top": [
     {
-     "n": "GLM-5.4",
-     "o": "zai-org",
-     "likes": 1229
-    },
-    {
      "n": "TinyASR",
      "o": "TelegramMessenger",
-     "likes": 1175
+     "likes": 1440
+    },
+    {
+     "n": "GLM-5.4",
+     "o": "zai-org",
+     "likes": 1274
     },
     {
      "n": "Muse-Glimmer-1.5-30B",
      "o": "meta-models",
-     "likes": 2300
-    },
-    {
-     "n": "Qwen4-35B-A3B",
-     "o": "Qwen",
-     "likes": 12170
+     "likes": 2343
     },
     {
      "n": "Neutrino-2",
      "o": "FermionResearch",
-     "likes": 726
+     "likes": 773
+    },
+    {
+     "n": "Qwen4-35B-A3B",
+     "o": "Qwen",
+     "likes": 12238
     }
    ],
    "history": [
@@ -855,7 +918,7 @@ window.AUTO = {
     ],
     [
      "2026-12-29",
-     "zai-org/GLM-5.4"
+     "TelegramMessenger/TinyASR"
     ]
    ]
   }
