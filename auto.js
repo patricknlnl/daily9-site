@@ -834,27 +834,27 @@ window.AUTO = {
     {
      "n": "TinyASR",
      "o": "TelegramMessenger",
-     "likes": 1812
+     "likes": 1831
     },
     {
      "n": "GLM-5.4",
      "o": "zai-org",
-     "likes": 1302
+     "likes": 1306
     },
     {
      "n": "Neutrino-2",
      "o": "FermionResearch",
-     "likes": 991
+     "likes": 994
     },
     {
      "n": "Muse-Glimmer-1.5-30B",
      "o": "meta-models",
-     "likes": 2375
+     "likes": 2377
     },
     {
      "n": "Qwen4-35B-A3B",
      "o": "Qwen",
-     "likes": 12271
+     "likes": 12277
     }
    ],
    "history": [
