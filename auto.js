@@ -757,27 +757,27 @@ window.AUTO = {
     {
      "n": "GLM-5.4",
      "o": "zai-org",
-     "likes": 1200
+     "likes": 1229
     },
     {
      "n": "TinyASR",
      "o": "TelegramMessenger",
-     "likes": 1106
+     "likes": 1175
     },
     {
      "n": "Muse-Glimmer-1.5-30B",
      "o": "meta-models",
-     "likes": 2284
+     "likes": 2300
     },
     {
      "n": "Qwen4-35B-A3B",
      "o": "Qwen",
-     "likes": 12141
+     "likes": 12170
     },
     {
-     "n": "NemoChonk-Nano-95B-A7B-Preview",
-     "o": "mistralai",
-     "likes": 3068
+     "n": "Neutrino-2",
+     "o": "FermionResearch",
+     "likes": 726
     }
    ],
    "history": [
