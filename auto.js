@@ -4,6 +4,13 @@ window.AUTO = {
  "episodes": [
   {
    "date": "2026-12-30",
+   "time": "2026-12-30T20:50:35+00:00",
+   "kind": "short",
+   "title": "Drone Finds Man and His Lost Dog on a Cliff #Shorts",
+   "youtube": "yu3fVGR9LXA"
+  },
+  {
+   "date": "2026-12-30",
    "time": "2026-12-30T19:56:33+00:00",
    "kind": "short",
    "title": "Robot Trashes a Slipper. Someone Was Still Wearing It #Shorts",
@@ -868,27 +875,27 @@ window.AUTO = {
     {
      "n": "TinyASR",
      "o": "TelegramMessenger",
-     "likes": 2937
+     "likes": 2962
     },
     {
      "n": "Neutrino-2",
      "o": "FermionResearch",
-     "likes": 1128
+     "likes": 1138
     },
     {
      "n": "GLM-5.4",
      "o": "zai-org",
-     "likes": 1399
+     "likes": 1405
     },
     {
      "n": "MiniCPM-o-5_5",
      "o": "openbmb",
-     "likes": 684
+     "likes": 689
     },
     {
      "n": "Qwen4-35B-A3B",
      "o": "Qwen",
-     "likes": 12461
+     "likes": 12467
     }
    ],
    "history": [
