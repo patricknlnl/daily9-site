@@ -1,24 +1,30 @@
 window.TODAY = {
-  "dag": "2026-12-29",
-  "ticker": "Researchers trick Amazon's health assistant into revealing tools • Free AI tool removes cracks from old paintings • Codex Cloud now previews iPhone apps without a Mac • Not financial advice.",
+  "dag": "2026-12-30",
+  "ticker": "1X begins delivering its NEO home robot • Google Says Hacker Stole Code for Two Gemini Models • AGIBOT unveils NORA, a robot that dances ballet • Literary Prize Committee Reviews AI Claims Against Australian Winner • Not financial advice.",
   "items": [
     {
-      "slug": "researchers-trick-amazon-s-health-assistant-into-revealing-t",
-      "titel": "Researchers trick Amazon's health assistant into revealing tools",
+      "slug": "1x-begins-delivering-its-neo-home-robot",
+      "titel": "1X begins delivering its NEO home robot",
       "soort": "hoofd",
-      "href": "/2026-12-29/researchers-trick-amazon-s-health-assistant-into-revealing-t/"
+      "href": "/2026-12-30/1x-begins-delivering-its-neo-home-robot/"
     },
     {
-      "slug": "free-ai-tool-removes-cracks-from-old-paintings",
-      "titel": "Free AI tool removes cracks from old paintings",
+      "slug": "google-says-hacker-stole-code-for-two-gemini-models",
+      "titel": "Google Says Hacker Stole Code for Two Gemini Models",
       "soort": "kop",
-      "href": "/2026-12-29/free-ai-tool-removes-cracks-from-old-paintings/"
+      "href": "/2026-12-30/google-says-hacker-stole-code-for-two-gemini-models/"
     },
     {
-      "slug": "codex-cloud-now-previews-iphone-apps-without-a-mac",
-      "titel": "Codex Cloud now previews iPhone apps without a Mac",
+      "slug": "agibot-unveils-nora-a-robot-that-dances-ballet",
+      "titel": "AGIBOT unveils NORA, a robot that dances ballet",
       "soort": "kop",
-      "href": "/2026-12-29/codex-cloud-now-previews-iphone-apps-without-a-mac/"
+      "href": "/2026-12-30/agibot-unveils-nora-a-robot-that-dances-ballet/"
+    },
+    {
+      "slug": "literary-prize-committee-reviews-ai-claims-against-australia",
+      "titel": "Literary Prize Committee Reviews AI Claims Against Australian Winner",
+      "soort": "kop",
+      "href": "/2026-12-30/literary-prize-committee-reviews-ai-claims-against-australia/"
     }
   ]
 };
