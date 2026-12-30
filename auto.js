@@ -4,6 +4,27 @@ window.AUTO = {
  "episodes": [
   {
    "date": "2026-12-30",
+   "time": "2026-12-30T19:56:33+00:00",
+   "kind": "short",
+   "title": "Robot Trashes a Slipper. Someone Was Still Wearing It #Shorts",
+   "youtube": "9hSiSLdhpes"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "2026-12-30T19:15:26+00:00",
+   "kind": "short",
+   "title": "This Tesla May Cost Marques Brownlee His Hair #Shorts",
+   "youtube": "b0J3wZQB1S0"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "2026-12-30T18:40:25+00:00",
+   "kind": "short",
+   "title": "This giant singer over Hong Kong is made of drones #Shorts",
+   "youtube": "u75xLlR75cg"
+  },
+  {
+   "date": "2026-12-30",
    "time": "2026-12-30T17:19:36+00:00",
    "kind": "episode",
    "title": "The First NEO Home Robots Are Delivered",
@@ -847,27 +868,27 @@ window.AUTO = {
     {
      "n": "TinyASR",
      "o": "TelegramMessenger",
-     "likes": 2778
-    },
-    {
-     "n": "GLM-5.4",
-     "o": "zai-org",
-     "likes": 1390
+     "likes": 2937
     },
     {
      "n": "Neutrino-2",
      "o": "FermionResearch",
-     "likes": 1097
+     "likes": 1128
+    },
+    {
+     "n": "GLM-5.4",
+     "o": "zai-org",
+     "likes": 1399
+    },
+    {
+     "n": "MiniCPM-o-5_5",
+     "o": "openbmb",
+     "likes": 684
     },
     {
      "n": "Qwen4-35B-A3B",
      "o": "Qwen",
-     "likes": 12433
-    },
-    {
-     "n": "Muse-Glimmer-1.5-30B",
-     "o": "meta-models",
-     "likes": 2471
+     "likes": 12461
     }
    ],
    "history": [
