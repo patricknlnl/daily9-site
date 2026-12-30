@@ -3,6 +3,13 @@ window.AUTO = {
  "updated": "2026-12-30",
  "episodes": [
   {
+   "date": "2026-12-30",
+   "time": "2026-12-30T17:19:36+00:00",
+   "kind": "episode",
+   "title": "The First NEO Home Robots Are Delivered",
+   "youtube": "Ik4KMLy5AVo"
+  },
+  {
    "date": "2026-12-29",
    "time": "2026-12-29T20:13:47+00:00",
    "kind": "short",
@@ -495,6 +502,12 @@ window.AUTO = {
  ],
  "news": [
   {
+   "title": "The First NEO Home Robots Are Delivered",
+   "source": "Humanoids Daily",
+   "url": "https://www.humanoidsdaily.com/news/1x-neo-deliveries-start-friends-family-developers-2027",
+   "date": "2026-12-30"
+  },
+  {
    "title": "Amazon's Health AI Believed a Planted Note",
    "source": "Rein Security",
    "url": "https://reinsec.io/blog/amazon-health-ai-agent-research/",
@@ -834,27 +847,27 @@ window.AUTO = {
     {
      "n": "TinyASR",
      "o": "TelegramMessenger",
-     "likes": 2010
+     "likes": 2778
     },
     {
      "n": "GLM-5.4",
      "o": "zai-org",
-     "likes": 1345
+     "likes": 1390
     },
     {
      "n": "Neutrino-2",
      "o": "FermionResearch",
-     "likes": 1022
-    },
-    {
-     "n": "Muse-Glimmer-1.5-30B",
-     "o": "meta-models",
-     "likes": 2417
+     "likes": 1097
     },
     {
      "n": "Qwen4-35B-A3B",
      "o": "Qwen",
-     "likes": 12320
+     "likes": 12433
+    },
+    {
+     "n": "Muse-Glimmer-1.5-30B",
+     "o": "meta-models",
+     "likes": 2471
     }
    ],
    "history": [
