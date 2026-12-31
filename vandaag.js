@@ -1,30 +1,30 @@
 window.TODAY = {
-  "dag": "2026-12-30",
-  "ticker": "1X begins delivering its NEO home robot • Google Says Hacker Stole Code for Two Gemini Models • AGIBOT unveils NORA, a robot that dances ballet • Literary Prize Committee Reviews AI Claims Against Australian Winner • Not financial advice.",
+  "dag": "2026-12-31",
+  "ticker": "Xiaomi robot model folds 3,294 boxes in 20 hours • California: a right to reach a human from January 1 • iQIYI premieres a full-length hybrid AI drama series • Musk says Grok 5 beta is open to select users • Not financial advice.",
   "items": [
     {
-      "slug": "1x-begins-delivering-its-neo-home-robot",
-      "titel": "1X begins delivering its NEO home robot",
+      "slug": "xiaomi-robot-model-folds-3-294-boxes-in-20-hours",
+      "titel": "Xiaomi robot model folds 3,294 boxes in 20 hours",
       "soort": "hoofd",
-      "href": "/2026-12-30/1x-begins-delivering-its-neo-home-robot/"
+      "href": "/2026-12-31/xiaomi-robot-model-folds-3-294-boxes-in-20-hours/"
     },
     {
-      "slug": "google-says-hacker-stole-code-for-two-gemini-models",
-      "titel": "Google Says Hacker Stole Code for Two Gemini Models",
+      "slug": "california-a-right-to-reach-a-human-from-january-1",
+      "titel": "California: a right to reach a human from January 1",
       "soort": "kop",
-      "href": "/2026-12-30/google-says-hacker-stole-code-for-two-gemini-models/"
+      "href": "/2026-12-31/california-a-right-to-reach-a-human-from-january-1/"
     },
     {
-      "slug": "agibot-unveils-nora-a-robot-that-dances-ballet",
-      "titel": "AGIBOT unveils NORA, a robot that dances ballet",
+      "slug": "iqiyi-premieres-a-full-length-hybrid-ai-drama-series",
+      "titel": "iQIYI premieres a full-length hybrid AI drama series",
       "soort": "kop",
-      "href": "/2026-12-30/agibot-unveils-nora-a-robot-that-dances-ballet/"
+      "href": "/2026-12-31/iqiyi-premieres-a-full-length-hybrid-ai-drama-series/"
     },
     {
-      "slug": "literary-prize-committee-reviews-ai-claims-against-australia",
-      "titel": "Literary Prize Committee Reviews AI Claims Against Australian Winner",
+      "slug": "musk-says-grok-5-beta-is-open-to-select-users",
+      "titel": "Musk says Grok 5 beta is open to select users",
       "soort": "kop",
-      "href": "/2026-12-30/literary-prize-committee-reviews-ai-claims-against-australia/"
+      "href": "/2026-12-31/musk-says-grok-5-beta-is-open-to-select-users/"
     }
   ]
 };
