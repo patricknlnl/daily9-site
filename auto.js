@@ -4,10 +4,66 @@ window.AUTO = {
  "episodes": [
   {
    "date": "2026-12-31",
+   "time": "2026-12-31T16:47:18+00:00",
+   "kind": "episode",
+   "title": "Xiaomi's New AI Gives Robots a First Day at Work",
+   "youtube": "hHFRz2R9Tbw"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "2026-12-31T16:29:55+00:00",
+   "kind": "short",
+   "title": "Would You Let a Robot Brush Your Hair? #Shorts",
+   "youtube": "NWBsKCz6J60"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "2026-12-31T14:33:49+00:00",
+   "kind": "short",
+   "title": "They Gave a Dancing Robot a Giant Bear Head #Shorts",
+   "youtube": "vkLm1WZNJvQ"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "2026-12-31T14:16:05+00:00",
+   "kind": "short",
+   "title": "What Did YOU Do This Year? This Robot Learned to Run #Shorts",
+   "youtube": "z1IDtirGoT0"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "2026-12-31T03:07:23+00:00",
+   "kind": "short",
+   "title": "121 AI Surfers Lost to the One That Did Nothing #Shorts",
+   "youtube": "ZVOHJ3ygPKc"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "2026-12-31T02:37:22+00:00",
+   "kind": "short",
+   "title": "This Robot Skateboards Blind... Until It Doesn't #Shorts",
+   "youtube": "0JmnBHG8aYs"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "2026-12-31T02:18:16+00:00",
+   "kind": "short",
+   "title": "Real Robot or Simulation? Spot All 5 Switches #Shorts",
+   "youtube": "4GdliLHy6H4"
+  },
+  {
+   "date": "2026-12-31",
    "time": "2026-12-31T01:43:47+00:00",
    "kind": "short",
    "title": "3.3 Billion Practice Steps and This Robot Still Can't Walk #Shorts",
    "youtube": "gySdoDH_B1k"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "2026-12-31T01:17:48+00:00",
+   "kind": "short",
+   "title": "Robot Gets a Cucumber, Grabs a Knife, Makes a Snack #Shorts",
+   "youtube": "cy04dOS3pA0"
   },
   {
    "date": "2026-12-31",
@@ -586,10 +642,28 @@ window.AUTO = {
  ],
  "news": [
   {
-   "title": "The First NEO Home Robots Are Delivered",
-   "source": "Humanoids Daily",
-   "url": "https://www.humanoidsdaily.com/news/1x-neo-deliveries-start-friends-family-developers-2027",
-   "date": "2026-12-30"
+   "title": "Xiaomi's New AI Gives Robots a First Day at Work",
+   "source": "Xiaomi Robotics",
+   "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+   "date": "2026-12-31"
+  },
+  {
+   "title": "California: right to reach humans",
+   "source": "KTLA",
+   "url": "https://ktla.com/news/california/new-california-law-targets-ai-chatbots-in-customer-service-requires-access-to-humans/amp/",
+   "date": "2026-12-31"
+  },
+  {
+   "title": "Real actors, AI-built worlds",
+   "source": "Unite.AI",
+   "url": "https://www.unite.ai/iqiyi-premieres-its-first-full-length-hybrid-ai-multi-season-drama/",
+   "date": "2026-12-31"
+  },
+  {
+   "title": "Grok 5 beta opens",
+   "source": "AI Frontier Post",
+   "url": "https://aifrontierpost.com/articles/musk-grok-5-beta-select-users-dec30/",
+   "date": "2026-12-31"
   }
  ],
  "boards": {
@@ -925,27 +999,27 @@ window.AUTO = {
     {
      "n": "TinyASR",
      "o": "TelegramMessenger",
-     "likes": 3128
-    },
-    {
-     "n": "Neutrino-2",
-     "o": "FermionResearch",
-     "likes": 1179
+     "likes": 3602
     },
     {
      "n": "MiniCPM-o-5_5",
      "o": "openbmb",
-     "likes": 753
+     "likes": 921
+    },
+    {
+     "n": "Neutrino-2",
+     "o": "FermionResearch",
+     "likes": 1221
     },
     {
      "n": "Qwen4-35B-A3B",
      "o": "Qwen",
-     "likes": 12504
+     "likes": 12621
     },
     {
-     "n": "Muse-Glimmer-1.5-30B",
-     "o": "meta-models",
-     "likes": 2543
+     "n": "MAGI-2",
+     "o": "sand-ai",
+     "likes": 667
     }
    ],
    "history": [
