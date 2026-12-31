@@ -1020,22 +1020,22 @@ window.AUTO = {
     {
      "n": "TinyASR",
      "o": "TelegramMessenger",
-     "likes": 3691
+     "likes": 3695
     },
     {
      "n": "MiniCPM-o-5_5",
      "o": "openbmb",
-     "likes": 938
+     "likes": 941
     },
     {
      "n": "Neutrino-2",
      "o": "FermionResearch",
-     "likes": 1233
+     "likes": 1235
     },
     {
      "n": "Qwen4-35B-A3B",
      "o": "Qwen",
-     "likes": 12649
+     "likes": 12651
     },
     {
      "n": "MAGI-2",
