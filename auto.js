@@ -1,7 +1,63 @@
 // Written by bijwerken.py every day. Do not edit by hand: changes are overwritten.
 window.AUTO = {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "episodes": [
+  {
+   "date": "2026-12-31",
+   "time": "2026-12-31T01:43:47+00:00",
+   "kind": "short",
+   "title": "3.3 Billion Practice Steps and This Robot Still Can't Walk #Shorts",
+   "youtube": "gySdoDH_B1k"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "2026-12-31T00:57:32+00:00",
+   "kind": "short",
+   "title": "AI Drone Loses at Tag When Nobody Is Chasing It #Shorts",
+   "youtube": "P84DJSQBnRY"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "2026-12-31T00:39:18+00:00",
+   "kind": "short",
+   "title": "Robots Fell Off Their Bikes 8,614 Times. Then One Rode Off. #Shorts",
+   "youtube": "1tnKU6-AexI"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "2026-12-31T00:21:42+00:00",
+   "kind": "short",
+   "title": "This Old Robot Got a Thank-You Film. And a Hug. #Shorts",
+   "youtube": "_o1D14xf4VU"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "2026-12-31T00:16:31+00:00",
+   "kind": "short",
+   "title": "They Asked This Robot to Jump. It Said No Thanks. #Shorts",
+   "youtube": "2S-2UFeNiIA"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "2026-12-30T23:44:36+00:00",
+   "kind": "short",
+   "title": "This Robot Looks for Bad Sidewalks. It Found One. #Shorts",
+   "youtube": "95qB-YVMcNE"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "2026-12-30T23:15:17+00:00",
+   "kind": "short",
+   "title": "The Driverless Tesla Had One Question: Is That a Service Dog? #Shorts",
+   "youtube": "3HMT9IvGz6g"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "2026-12-30T22:26:11+00:00",
+   "kind": "short",
+   "title": "This Robot Missed for Hours. Then: 100 Out of 100 #Shorts",
+   "youtube": "oj2n0wRscJ8"
+  },
   {
    "date": "2026-12-30",
    "time": "2026-12-30T20:50:35+00:00",
@@ -534,12 +590,6 @@ window.AUTO = {
    "source": "Humanoids Daily",
    "url": "https://www.humanoidsdaily.com/news/1x-neo-deliveries-start-friends-family-developers-2027",
    "date": "2026-12-30"
-  },
-  {
-   "title": "Amazon's Health AI Believed a Planted Note",
-   "source": "Rein Security",
-   "url": "https://reinsec.io/blog/amazon-health-ai-agent-research/",
-   "date": "2026-12-29"
   }
  ],
  "boards": {
@@ -875,27 +925,27 @@ window.AUTO = {
     {
      "n": "TinyASR",
      "o": "TelegramMessenger",
-     "likes": 2962
+     "likes": 3128
     },
     {
      "n": "Neutrino-2",
      "o": "FermionResearch",
-     "likes": 1138
-    },
-    {
-     "n": "GLM-5.4",
-     "o": "zai-org",
-     "likes": 1405
+     "likes": 1179
     },
     {
      "n": "MiniCPM-o-5_5",
      "o": "openbmb",
-     "likes": 689
+     "likes": 753
     },
     {
      "n": "Qwen4-35B-A3B",
      "o": "Qwen",
-     "likes": 12467
+     "likes": 12504
+    },
+    {
+     "n": "Muse-Glimmer-1.5-30B",
+     "o": "meta-models",
+     "likes": 2543
     }
    ],
    "history": [
@@ -977,6 +1027,10 @@ window.AUTO = {
     ],
     [
      "2026-12-30",
+     "TelegramMessenger/TinyASR"
+    ],
+    [
+     "2026-12-31",
      "TelegramMessenger/TinyASR"
     ]
    ]
