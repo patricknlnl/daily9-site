@@ -4,6 +4,27 @@ window.AUTO = {
  "episodes": [
   {
    "date": "2026-12-31",
+   "time": "2026-12-31T19:29:36+00:00",
+   "kind": "short",
+   "title": "A Robot, a Lemon and 31 Very Long Minutes #Shorts",
+   "youtube": "4QwporID6-Y"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "2026-12-31T18:58:58+00:00",
+   "kind": "short",
+   "title": "Tesla's Robots Play Soccer, and One Lands a Nutmeg #Shorts",
+   "youtube": "JePm51eKiRM"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "2026-12-31T17:27:59+00:00",
+   "kind": "short",
+   "title": "This Robotaxi Says It's a Little Sleepy #Shorts",
+   "youtube": "avaWk8CFRB4"
+  },
+  {
+   "date": "2026-12-31",
    "time": "2026-12-31T16:47:18+00:00",
    "kind": "episode",
    "title": "Xiaomi's New AI Gives Robots a First Day at Work",
@@ -999,27 +1020,27 @@ window.AUTO = {
     {
      "n": "TinyASR",
      "o": "TelegramMessenger",
-     "likes": 3602
+     "likes": 3691
     },
     {
      "n": "MiniCPM-o-5_5",
      "o": "openbmb",
-     "likes": 921
+     "likes": 938
     },
     {
      "n": "Neutrino-2",
      "o": "FermionResearch",
-     "likes": 1221
+     "likes": 1233
     },
     {
      "n": "Qwen4-35B-A3B",
      "o": "Qwen",
-     "likes": 12621
+     "likes": 12649
     },
     {
      "n": "MAGI-2",
      "o": "sand-ai",
-     "likes": 667
+     "likes": 678
     }
    ],
    "history": [
