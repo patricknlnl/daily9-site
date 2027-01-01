@@ -1,6 +1,6 @@
 // Written by bijwerken.py every day. Do not edit by hand: changes are overwritten.
 window.AUTO = {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "episodes": [
   {
    "date": "2026-12-31",
@@ -1020,27 +1020,27 @@ window.AUTO = {
     {
      "n": "TinyASR",
      "o": "TelegramMessenger",
-     "likes": 3695
+     "likes": 3753
     },
     {
      "n": "MiniCPM-o-5_5",
      "o": "openbmb",
-     "likes": 941
-    },
-    {
-     "n": "Neutrino-2",
-     "o": "FermionResearch",
-     "likes": 1235
+     "likes": 958
     },
     {
      "n": "Qwen4-35B-A3B",
      "o": "Qwen",
-     "likes": 12651
+     "likes": 12688
+    },
+    {
+     "n": "Neutrino-2",
+     "o": "FermionResearch",
+     "likes": 1243
     },
     {
      "n": "MAGI-2",
      "o": "sand-ai",
-     "likes": 678
+     "likes": 686
     }
    ],
    "history": [
@@ -1126,6 +1126,10 @@ window.AUTO = {
     ],
     [
      "2026-12-31",
+     "TelegramMessenger/TinyASR"
+    ],
+    [
+     "2027-01-01",
      "TelegramMessenger/TinyASR"
     ]
    ]
