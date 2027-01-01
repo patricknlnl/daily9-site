@@ -3,6 +3,27 @@ window.AUTO = {
  "updated": "2027-01-01",
  "episodes": [
   {
+   "date": "2027-01-01",
+   "time": "2027-01-01T19:17:28+00:00",
+   "kind": "other",
+   "title": "Tesla's New Robot Plays Soccer. Who Is Steering?",
+   "youtube": "xRWa97zGFro"
+  },
+  {
+   "date": "2027-01-01",
+   "time": "2027-01-01T17:06:08+00:00",
+   "kind": "short",
+   "title": "6 Tesla Robotaxis Blocked Both Lanes on New Year's Eve, and More Kept Coming #Shorts",
+   "youtube": "-Vl2Jd97Z3U"
+  },
+  {
+   "date": "2027-01-01",
+   "time": "2027-01-01T15:55:37+00:00",
+   "kind": "short",
+   "title": "Cop vs. robotaxi: driverless Waymo gets stuck mid U-turn in Tampa #Shorts",
+   "youtube": "3zEEzfTUJ3M"
+  },
+  {
    "date": "2026-12-31",
    "time": "2026-12-31T19:29:36+00:00",
    "kind": "short",
@@ -1020,27 +1041,27 @@ window.AUTO = {
     {
      "n": "TinyASR",
      "o": "TelegramMessenger",
-     "likes": 3753
+     "likes": 4104
     },
     {
      "n": "MiniCPM-o-5_5",
      "o": "openbmb",
-     "likes": 958
+     "likes": 1038
     },
     {
      "n": "Qwen4-35B-A3B",
      "o": "Qwen",
-     "likes": 12688
-    },
-    {
-     "n": "Neutrino-2",
-     "o": "FermionResearch",
-     "likes": 1243
+     "likes": 12792
     },
     {
      "n": "MAGI-2",
      "o": "sand-ai",
-     "likes": 686
+     "likes": 720
+    },
+    {
+     "n": "neutts-mini-1",
+     "o": "neuphonic",
+     "likes": 1055
     }
    ],
    "history": [
