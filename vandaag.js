@@ -1,30 +1,30 @@
 window.TODAY = {
-  "dag": "2026-12-31",
-  "ticker": "Xiaomi robot model folds 3,294 boxes in 20 hours • California: a right to reach a human from January 1 • iQIYI premieres a full-length hybrid AI drama series • Musk says Grok 5 beta is open to select users • Not financial advice.",
+  "dag": "2027-01-01",
+  "ticker": "Tesla shows new Optimus robot playing soccer, carrying sofa • Anthropic apologizes for sharing Claude chat titles with vendor • New year brings new AI chatbot rules in US states • US clears Starcloud's plan for 88,000 data center satellites • Not financial advice.",
   "items": [
     {
-      "slug": "xiaomi-robot-model-folds-3-294-boxes-in-20-hours",
-      "titel": "Xiaomi robot model folds 3,294 boxes in 20 hours",
+      "slug": "tesla-shows-new-optimus-robot-playing-soccer-carrying-sofa",
+      "titel": "Tesla shows new Optimus robot playing soccer, carrying sofa",
       "soort": "hoofd",
-      "href": "/2026-12-31/xiaomi-robot-model-folds-3-294-boxes-in-20-hours/"
+      "href": "/2027-01-01/tesla-shows-new-optimus-robot-playing-soccer-carrying-sofa/"
     },
     {
-      "slug": "california-a-right-to-reach-a-human-from-january-1",
-      "titel": "California: a right to reach a human from January 1",
+      "slug": "anthropic-apologizes-for-sharing-claude-chat-titles-with-ven",
+      "titel": "Anthropic apologizes for sharing Claude chat titles with vendor",
       "soort": "kop",
-      "href": "/2026-12-31/california-a-right-to-reach-a-human-from-january-1/"
+      "href": "/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-titles-with-ven/"
     },
     {
-      "slug": "iqiyi-premieres-a-full-length-hybrid-ai-drama-series",
-      "titel": "iQIYI premieres a full-length hybrid AI drama series",
+      "slug": "new-year-brings-new-ai-chatbot-rules-in-us-states",
+      "titel": "New year brings new AI chatbot rules in US states",
       "soort": "kop",
-      "href": "/2026-12-31/iqiyi-premieres-a-full-length-hybrid-ai-drama-series/"
+      "href": "/2027-01-01/new-year-brings-new-ai-chatbot-rules-in-us-states/"
     },
     {
-      "slug": "musk-says-grok-5-beta-is-open-to-select-users",
-      "titel": "Musk says Grok 5 beta is open to select users",
+      "slug": "us-clears-starcloud-s-plan-for-88-000-data-center-satellites",
+      "titel": "US clears Starcloud's plan for 88,000 data center satellites",
       "soort": "kop",
-      "href": "/2026-12-31/musk-says-grok-5-beta-is-open-to-select-users/"
+      "href": "/2027-01-01/us-clears-starcloud-s-plan-for-88-000-data-center-satellites/"
     }
   ]
 };
