@@ -1041,27 +1041,27 @@ window.AUTO = {
     {
      "n": "TinyASR",
      "o": "TelegramMessenger",
-     "likes": 4104
+     "likes": 4155
     },
     {
      "n": "MiniCPM-o-5_5",
      "o": "openbmb",
-     "likes": 1038
+     "likes": 1055
     },
     {
      "n": "Qwen4-35B-A3B",
      "o": "Qwen",
-     "likes": 12792
+     "likes": 12809
     },
     {
      "n": "MAGI-2",
      "o": "sand-ai",
-     "likes": 720
+     "likes": 734
     },
     {
      "n": "neutts-mini-1",
      "o": "neuphonic",
-     "likes": 1055
+     "likes": 1071
     }
    ],
    "history": [
