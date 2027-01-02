@@ -3,6 +3,34 @@ window.AUTO = {
  "updated": "2027-01-02",
  "episodes": [
   {
+   "date": "2027-01-02",
+   "time": "2027-01-02T14:00:10+00:00",
+   "kind": "episode",
+   "title": "Grok 5 Almost Catches the AI Leaders",
+   "youtube": "njY0zkOiK9c"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "2027-01-02T06:37:34+00:00",
+   "kind": "short",
+   "title": "Viral 'Samsung robot fight' is AI: the real 2019 brawl was between people #Shorts",
+   "youtube": "T-r03YpZsig"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "2027-01-02T05:24:47+00:00",
+   "kind": "short",
+   "title": "She spent New Year's Eve at a robot fashion show #Shorts",
+   "youtube": "CbbRZL8yh90"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "2027-01-02T02:23:32+00:00",
+   "kind": "short",
+   "title": "A Battlefield Robot Took a Walk in San Francisco and Shook Hands #Shorts",
+   "youtube": "-ufcInwgf0g"
+  },
+  {
    "date": "2027-01-01",
    "time": "2027-01-01T19:17:28+00:00",
    "kind": "other",
@@ -684,6 +712,30 @@ window.AUTO = {
  ],
  "news": [
   {
+   "title": "Grok 5 Almost Catches the AI Leaders",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "AI chips boost South Korea's exports",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2027/01/01/global-ai-boom-fuels-south-koreas-fastest-export-growth-in-53-years",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "AI agents now haggle for cars",
+   "source": "gadgetreview.com",
+   "url": "https://www.gadgetreview.com/ai-agents-are-negotiating-car-prices-now-dealers-are-building-bots-to-catch-them",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "A robot pet that flies",
+   "source": "MakeUseOf",
+   "url": "https://www.makeuseof.com/ces-2027-will-have-a-flying-robot-pet-walking-robots-and-no-sony/",
+   "date": "2027-01-02"
+  },
+  {
    "title": "Xiaomi's New AI Gives Robots a First Day at Work",
    "source": "Xiaomi Robotics",
    "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
@@ -1041,27 +1093,27 @@ window.AUTO = {
     {
      "n": "TinyASR",
      "o": "TelegramMessenger",
-     "likes": 4250
+     "likes": 4449
     },
     {
      "n": "MiniCPM-o-5_5",
      "o": "openbmb",
-     "likes": 1097
+     "likes": 1144
     },
     {
      "n": "Qwen4-35B-A3B",
      "o": "Qwen",
-     "likes": 12861
+     "likes": 12953
     },
     {
      "n": "MAGI-2",
      "o": "sand-ai",
-     "likes": 760
+     "likes": 782
     },
     {
      "n": "neutts-mini-1",
      "o": "neuphonic",
-     "likes": 1106
+     "likes": 1137
     }
    ],
    "history": [
